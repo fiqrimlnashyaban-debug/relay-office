@@ -1,0 +1,5828 @@
+{
+  "format": "agent-office-layout",
+  "version": 1,
+  "template": "office-hq",
+  "units": "m",
+  "up": "y",
+  "bounds": {
+    "minX": -29.9574,
+    "maxX": 46.224,
+    "minZ": -18.2287,
+    "maxZ": 26.8685
+  },
+  "nav": {
+    "cellSize": 0.25,
+    "agentRadius": 0.28
+  },
+  "rooms": [
+    {
+      "id": "joyce",
+      "name": "Ruang Tim 1",
+      "minX": -24.65,
+      "maxX": -10.875,
+      "minZ": -13.92,
+      "maxZ": -3.48
+    },
+    {
+      "id": "luffy",
+      "name": "Ruang Tim 2",
+      "minX": -10.875,
+      "maxX": 6.525,
+      "minZ": -13.92,
+      "maxZ": -3.48
+    },
+    {
+      "id": "meeting",
+      "name": "Ruang Meeting",
+      "minX": 6.525,
+      "maxX": 16.675,
+      "minZ": -13.92,
+      "maxZ": -3.48
+    },
+    {
+      "id": "studiovideo",
+      "name": "Studio Video",
+      "minX": 16.675,
+      "maxX": 23.2,
+      "minZ": -13.92,
+      "maxZ": -3.48
+    },
+    {
+      "id": "studiopodcast",
+      "name": "Studio Podcast",
+      "minX": 23.2,
+      "maxX": 29.725,
+      "minZ": -13.92,
+      "maxZ": -3.48
+    },
+    {
+      "id": "corridor",
+      "name": "Koridor",
+      "minX": -24.65,
+      "maxX": 29.725,
+      "minZ": -3.48,
+      "maxZ": 0
+    },
+    {
+      "id": "kitchen",
+      "name": "Dapur & Kopi",
+      "minX": -24.65,
+      "maxX": -13.05,
+      "minZ": 0,
+      "maxZ": 10.15
+    },
+    {
+      "id": "lounge",
+      "name": "Ruang Santai",
+      "minX": -13.05,
+      "maxX": -2.9,
+      "minZ": 0,
+      "maxZ": 10.15
+    },
+    {
+      "id": "lobby",
+      "name": "Lobi",
+      "minX": -2.9,
+      "maxX": 5.8,
+      "minZ": 0,
+      "maxZ": 10.15
+    },
+    {
+      "id": "gameroom",
+      "name": "Ruang Game",
+      "minX": 5.8,
+      "maxX": 20.3,
+      "minZ": 0,
+      "maxZ": 10.15
+    },
+    {
+      "id": "studiofoto",
+      "name": "Studio Foto",
+      "minX": 20.3,
+      "maxX": 29.725,
+      "minZ": 0,
+      "maxZ": 10.15
+    },
+    {
+      "id": "aiteam",
+      "name": "Ruang Tim 3",
+      "minX": 29.725,
+      "maxX": 41.325,
+      "minZ": -13.92,
+      "maxZ": 0
+    },
+    {
+      "id": "serverroom",
+      "name": "Ruang Server",
+      "minX": 29.725,
+      "maxX": 41.325,
+      "minZ": 0,
+      "maxZ": 10.15
+    },
+    {
+      "id": "pool",
+      "name": "Kolam & Santai Outdoor",
+      "minX": -24.65,
+      "maxX": -2.9,
+      "minZ": 10.15,
+      "maxZ": 26.1
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "aiteam_armchair",
+      "minX": 35.251,
+      "maxX": 36.0398,
+      "minZ": -2.4737,
+      "maxZ": -1.5863,
+      "height": 0.8065
+    },
+    {
+      "id": "aiteam_beanbag_1",
+      "minX": 39.5031,
+      "maxX": 40.5369,
+      "minZ": -5.5858,
+      "maxZ": -4.5642,
+      "height": 0.667
+    },
+    {
+      "id": "aiteam_beanbag_2",
+      "minX": 39.6481,
+      "maxX": 40.6819,
+      "minZ": -6.8908,
+      "maxZ": -5.8692,
+      "height": 0.667
+    },
+    {
+      "id": "aiteam_bin",
+      "minX": 30.6241,
+      "maxX": 30.8559,
+      "minZ": -5.9189,
+      "maxZ": -5.6811,
+      "height": 0.3118
+    },
+    {
+      "id": "aiteam_chair_1",
+      "minX": 32.3495,
+      "maxX": 32.8498,
+      "minZ": -7.2761,
+      "maxZ": -6.7425,
+      "height": 0.8483
+    },
+    {
+      "id": "aiteam_chair_2",
+      "minX": 34.2916,
+      "maxX": 34.8026,
+      "minZ": -7.2922,
+      "maxZ": -6.7772,
+      "height": 0.8193
+    },
+    {
+      "id": "aiteam_chair_3",
+      "minX": 36.2349,
+      "maxX": 36.776,
+      "minZ": -7.3072,
+      "maxZ": -6.7624,
+      "height": 0.8193
+    },
+    {
+      "id": "aiteam_chair_4",
+      "minX": 38.189,
+      "maxX": 38.7301,
+      "minZ": -7.3072,
+      "maxZ": -6.7624,
+      "height": 0.8193
+    },
+    {
+      "id": "aiteam_chair_5",
+      "minX": 38.1849,
+      "maxX": 38.7212,
+      "minZ": -9.515,
+      "maxZ": -8.9478,
+      "height": 0.8483
+    },
+    {
+      "id": "aiteam_chair_6",
+      "minX": 36.2645,
+      "maxX": 36.743,
+      "minZ": -9.4468,
+      "maxZ": -8.9639,
+      "height": 0.8193
+    },
+    {
+      "id": "aiteam_chair_7",
+      "minX": 34.2899,
+      "maxX": 34.8009,
+      "minZ": -9.4628,
+      "maxZ": -8.9478,
+      "height": 0.8193
+    },
+    {
+      "id": "aiteam_chair_8",
+      "minX": 32.3165,
+      "maxX": 32.8576,
+      "minZ": -9.4776,
+      "maxZ": -8.9328,
+      "height": 0.8193
+    },
+    {
+      "id": "aiteam_coatrack",
+      "minX": 30.2521,
+      "maxX": 30.711,
+      "minZ": -3.973,
+      "maxZ": -3.567,
+      "height": 1.74
+    },
+    {
+      "id": "aiteam_cooler",
+      "minX": 33.0455,
+      "maxX": 33.3645,
+      "minZ": -13.3545,
+      "maxZ": -13.0065,
+      "height": 1.1455
+    },
+    {
+      "id": "aiteam_couch",
+      "minX": 33.1905,
+      "maxX": 34.6695,
+      "minZ": -1.2891,
+      "maxZ": -0.5002,
+      "height": 0.8065
+    },
+    {
+      "id": "aiteam_cubback_1",
+      "minX": 31.5665,
+      "maxX": 33.611,
+      "minZ": -8.1707,
+      "maxZ": -8.0693,
+      "height": 1.2753
+    },
+    {
+      "id": "aiteam_cubback_2",
+      "minX": 33.524,
+      "maxX": 35.5685,
+      "minZ": -8.1707,
+      "maxZ": -8.0729,
+      "height": 1.2753
+    },
+    {
+      "id": "aiteam_cubback_3",
+      "minX": 35.4815,
+      "maxX": 37.526,
+      "minZ": -8.1707,
+      "maxZ": -8.0693,
+      "height": 1.2753
+    },
+    {
+      "id": "aiteam_cubback_4",
+      "minX": 37.439,
+      "maxX": 39.4835,
+      "minZ": -8.1707,
+      "maxZ": -8.0693,
+      "height": 1.2753
+    },
+    {
+      "id": "aiteam_cubside_1",
+      "minX": 31.5592,
+      "maxX": 31.6753,
+      "minZ": -8.0838,
+      "maxZ": -6.5758,
+      "height": 1.2941
+    },
+    {
+      "id": "aiteam_cubside_2",
+      "minX": 33.5168,
+      "maxX": 33.6328,
+      "minZ": -8.0838,
+      "maxZ": -6.5758,
+      "height": 1.2941
+    },
+    {
+      "id": "aiteam_cubside_3",
+      "minX": 35.4743,
+      "maxX": 35.5903,
+      "minZ": -8.0838,
+      "maxZ": -6.5758,
+      "height": 1.2941
+    },
+    {
+      "id": "aiteam_cubside_4",
+      "minX": 37.4318,
+      "maxX": 37.5478,
+      "minZ": -8.0838,
+      "maxZ": -6.5758,
+      "height": 1.2941
+    },
+    {
+      "id": "aiteam_cubside_4_end",
+      "minX": 39.3893,
+      "maxX": 39.5053,
+      "minZ": -8.0838,
+      "maxZ": -6.5758,
+      "height": 1.2941
+    },
+    {
+      "id": "aiteam_cubside_5",
+      "minX": 39.3748,
+      "maxX": 39.4908,
+      "minZ": -9.6643,
+      "maxZ": -8.1562,
+      "height": 1.2941
+    },
+    {
+      "id": "aiteam_cubside_6",
+      "minX": 37.4173,
+      "maxX": 37.5333,
+      "minZ": -9.6643,
+      "maxZ": -8.1562,
+      "height": 1.2941
+    },
+    {
+      "id": "aiteam_cubside_7",
+      "minX": 35.4598,
+      "maxX": 35.5758,
+      "minZ": -9.6643,
+      "maxZ": -8.1562,
+      "height": 1.2941
+    },
+    {
+      "id": "aiteam_cubside_8",
+      "minX": 33.5023,
+      "maxX": 33.6183,
+      "minZ": -9.6643,
+      "maxZ": -8.1562,
+      "height": 1.2941
+    },
+    {
+      "id": "aiteam_cubside_8_end",
+      "minX": 31.5448,
+      "maxX": 31.6608,
+      "minZ": -9.6643,
+      "maxZ": -8.1562,
+      "height": 1.2941
+    },
+    {
+      "id": "aiteam_desk_1",
+      "minX": 31.8808,
+      "maxX": 33.2993,
+      "minZ": -8.004,
+      "maxZ": -7.2621,
+      "height": 1.193
+    },
+    {
+      "id": "aiteam_desk_2",
+      "minX": 33.8575,
+      "maxX": 35.2568,
+      "minZ": -8.004,
+      "maxZ": -7.2777,
+      "height": 1.193
+    },
+    {
+      "id": "aiteam_desk_3",
+      "minX": 35.815,
+      "maxX": 37.2142,
+      "minZ": -8.0468,
+      "maxZ": -7.2741,
+      "height": 1.193
+    },
+    {
+      "id": "aiteam_desk_4",
+      "minX": 37.7473,
+      "maxX": 39.1717,
+      "minZ": -8.004,
+      "maxZ": -7.277,
+      "height": 1.193
+    },
+    {
+      "id": "aiteam_desk_5",
+      "minX": 37.7725,
+      "maxX": 39.1582,
+      "minZ": -8.9684,
+      "maxZ": -8.236,
+      "height": 1.193
+    },
+    {
+      "id": "aiteam_desk_6",
+      "minX": 35.7824,
+      "maxX": 37.1985,
+      "minZ": -8.9676,
+      "maxZ": -8.236,
+      "height": 1.193
+    },
+    {
+      "id": "aiteam_desk_7",
+      "minX": 33.8575,
+      "maxX": 35.2519,
+      "minZ": -8.961,
+      "maxZ": -8.236,
+      "height": 1.193
+    },
+    {
+      "id": "aiteam_desk_8",
+      "minX": 31.8783,
+      "maxX": 33.2775,
+      "minZ": -8.961,
+      "maxZ": -8.236,
+      "height": 1.193
+    },
+    {
+      "id": "aiteam_file_0",
+      "minX": 40.4652,
+      "maxX": 41.1873,
+      "minZ": -13.427,
+      "maxZ": -12.818,
+      "height": 1.392
+    },
+    {
+      "id": "aiteam_file_1",
+      "minX": 40.4652,
+      "maxX": 41.1873,
+      "minZ": -12.702,
+      "maxZ": -12.093,
+      "height": 1.102
+    },
+    {
+      "id": "aiteam_file_2",
+      "minX": 40.7233,
+      "maxX": 41.1873,
+      "minZ": -11.6943,
+      "maxZ": -10.3458,
+      "height": 2.0155
+    },
+    {
+      "id": "aiteam_lowtable",
+      "minX": 33.5602,
+      "maxX": 34.2998,
+      "minZ": -2.6941,
+      "maxZ": -1.5109,
+      "height": 0.3915
+    },
+    {
+      "id": "aiteam_plant_1",
+      "minX": 30.1573,
+      "maxX": 30.7414,
+      "minZ": -0.952,
+      "maxZ": -0.4911,
+      "height": 1.0137
+    },
+    {
+      "id": "aiteam_plant_2",
+      "minX": 40.3073,
+      "maxX": 40.8914,
+      "minZ": -13.422,
+      "maxZ": -12.9611,
+      "height": 1.0137
+    },
+    {
+      "id": "aiteam_plant_3",
+      "minX": 38.814,
+      "maxX": 39.1979,
+      "minZ": -13.4336,
+      "maxZ": -13.1025,
+      "height": 0.8989
+    },
+    {
+      "id": "aiteam_printer",
+      "minX": 30.595,
+      "maxX": 32.48,
+      "minZ": -13.7823,
+      "maxZ": -13.0181,
+      "height": 1.1673
+    },
+    {
+      "id": "aiteam_recycle",
+      "minX": 36.5908,
+      "maxX": 37.6493,
+      "minZ": -0.7033,
+      "maxZ": -0.3117,
+      "height": 0.654
+    },
+    {
+      "id": "aiteam_robot",
+      "minX": 38.135,
+      "maxX": 39.875,
+      "minZ": -2.755,
+      "maxZ": -1.74,
+      "height": 1.5482
+    },
+    {
+      "id": "bench_1",
+      "minX": 3.1175,
+      "maxX": 4.4225,
+      "minZ": 12.8325,
+      "maxZ": 13.2965,
+      "height": 0.5655
+    },
+    {
+      "id": "bench_2",
+      "minX": 3.1175,
+      "maxX": 4.4225,
+      "minZ": 15.1525,
+      "maxZ": 15.6165,
+      "height": 0.5655
+    },
+    {
+      "id": "bike_rack",
+      "minX": 7.1775,
+      "maxX": 9.0625,
+      "minZ": 11.861,
+      "maxZ": 13.369,
+      "height": 0.8193
+    },
+    {
+      "id": "bollard_0",
+      "minX": -2.494,
+      "maxX": -2.291,
+      "minZ": 11.4985,
+      "maxZ": 11.7015,
+      "height": 0.638
+    },
+    {
+      "id": "bollard_1",
+      "minX": -2.494,
+      "maxX": -2.291,
+      "minZ": 14.3985,
+      "maxZ": 14.6015,
+      "height": 0.638
+    },
+    {
+      "id": "bollard_2",
+      "minX": -2.494,
+      "maxX": -2.291,
+      "minZ": 17.2985,
+      "maxZ": 17.5015,
+      "height": 0.638
+    },
+    {
+      "id": "bollard_3",
+      "minX": -2.494,
+      "maxX": -2.291,
+      "minZ": 20.1985,
+      "maxZ": 20.4015,
+      "height": 0.638
+    },
+    {
+      "id": "bollard_4",
+      "minX": -2.494,
+      "maxX": -2.291,
+      "minZ": 23.0985,
+      "maxZ": 23.3015,
+      "height": 0.638
+    },
+    {
+      "id": "bollard_5",
+      "minX": 0.551,
+      "maxX": 0.754,
+      "minZ": 13.5285,
+      "maxZ": 13.7315,
+      "height": 0.638
+    },
+    {
+      "id": "bollard_6",
+      "minX": 2.146,
+      "maxX": 2.349,
+      "minZ": 13.5285,
+      "maxZ": 13.7315,
+      "height": 0.638
+    },
+    {
+      "id": "bollard_7",
+      "minX": 0.551,
+      "maxX": 0.754,
+      "minZ": 16.4285,
+      "maxZ": 16.6315,
+      "height": 0.638
+    },
+    {
+      "id": "bollard_8",
+      "minX": 2.146,
+      "maxX": 2.349,
+      "minZ": 16.4285,
+      "maxZ": 16.6315,
+      "height": 0.638
+    },
+    {
+      "id": "column_1",
+      "minX": -11.165,
+      "maxX": -10.585,
+      "minZ": -3.77,
+      "maxZ": -3.19,
+      "height": 2.929
+    },
+    {
+      "id": "column_2",
+      "minX": 6.235,
+      "maxX": 6.815,
+      "minZ": -3.77,
+      "maxZ": -3.19,
+      "height": 2.929
+    },
+    {
+      "id": "column_3",
+      "minX": 16.385,
+      "maxX": 16.965,
+      "minZ": -3.77,
+      "maxZ": -3.19,
+      "height": 2.929
+    },
+    {
+      "id": "column_4",
+      "minX": 22.91,
+      "maxX": 23.49,
+      "minZ": -3.77,
+      "maxZ": -3.19,
+      "height": 2.929
+    },
+    {
+      "id": "column_5",
+      "minX": -13.34,
+      "maxX": -12.76,
+      "minZ": -0.29,
+      "maxZ": 0.29,
+      "height": 2.929
+    },
+    {
+      "id": "column_6",
+      "minX": -3.19,
+      "maxX": -2.61,
+      "minZ": -0.29,
+      "maxZ": 0.29,
+      "height": 2.929
+    },
+    {
+      "id": "column_7",
+      "minX": 5.51,
+      "maxX": 6.09,
+      "minZ": -0.29,
+      "maxZ": 0.29,
+      "height": 2.929
+    },
+    {
+      "id": "column_8",
+      "minX": 20.01,
+      "maxX": 20.59,
+      "minZ": -0.29,
+      "maxZ": 0.29,
+      "height": 2.929
+    },
+    {
+      "id": "corridor_bench_1",
+      "minX": -2.1025,
+      "maxX": -0.7975,
+      "minZ": -3.219,
+      "maxZ": -2.755,
+      "height": 0.5655
+    },
+    {
+      "id": "corridor_plant_0",
+      "minX": -21.3177,
+      "maxX": -20.7336,
+      "minZ": -0.807,
+      "maxZ": -0.3461,
+      "height": 1.0137
+    },
+    {
+      "id": "corridor_plant_1",
+      "minX": -7.8327,
+      "maxX": -7.2486,
+      "minZ": -3.127,
+      "maxZ": -2.6661,
+      "height": 1.0137
+    },
+    {
+      "id": "corridor_plant_2",
+      "minX": 4.0573,
+      "maxX": 4.6414,
+      "minZ": -0.807,
+      "maxZ": -0.3461,
+      "height": 1.0137
+    },
+    {
+      "id": "corridor_plant_3",
+      "minX": 14.9323,
+      "maxX": 15.5164,
+      "minZ": -3.127,
+      "maxZ": -2.6661,
+      "height": 1.0137
+    },
+    {
+      "id": "corridor_plant_4",
+      "minX": 22.6173,
+      "maxX": 23.2014,
+      "minZ": -0.807,
+      "maxZ": -0.3461,
+      "height": 1.0137
+    },
+    {
+      "id": "corridor_recycle",
+      "minX": -24.2658,
+      "maxX": -23.8743,
+      "minZ": -2.2693,
+      "maxZ": -1.2108,
+      "height": 0.654
+    },
+    {
+      "id": "corridor_vending",
+      "minX": 28.2025,
+      "maxX": 29.0725,
+      "minZ": -0.9425,
+      "maxZ": -0.1885,
+      "height": 1.885
+    },
+    {
+      "id": "entrance_planter_1",
+      "minX": -1.1238,
+      "maxX": -0.6163,
+      "minZ": 10.3095,
+      "maxZ": 11.7305,
+      "height": 0.812
+    },
+    {
+      "id": "entrance_planter_2",
+      "minX": 3.5162,
+      "maxX": 4.0237,
+      "minZ": 10.3095,
+      "maxZ": 11.7305,
+      "height": 0.812
+    },
+    {
+      "id": "front_planter_1",
+      "minX": 5.8145,
+      "maxX": 7.2355,
+      "minZ": 10.7663,
+      "maxZ": 11.2738,
+      "height": 0.812
+    },
+    {
+      "id": "front_planter_2",
+      "minX": 10.8895,
+      "maxX": 12.3105,
+      "minZ": 10.7663,
+      "maxZ": 11.2738,
+      "height": 0.812
+    },
+    {
+      "id": "front_planter_3",
+      "minX": 15.9645,
+      "maxX": 17.3855,
+      "minZ": 10.7663,
+      "maxZ": 11.2738,
+      "height": 0.812
+    },
+    {
+      "id": "front_planter_4",
+      "minX": 21.7645,
+      "maxX": 23.1855,
+      "minZ": 10.7663,
+      "maxZ": 11.2738,
+      "height": 0.812
+    },
+    {
+      "id": "front_planter_5",
+      "minX": 26.8395,
+      "maxX": 28.2605,
+      "minZ": 10.7663,
+      "maxZ": 11.2738,
+      "height": 0.812
+    },
+    {
+      "id": "front_planter_x0",
+      "minX": 32.6395,
+      "maxX": 34.0605,
+      "minZ": 10.7663,
+      "maxZ": 11.2738,
+      "height": 0.812
+    },
+    {
+      "id": "front_planter_x1",
+      "minX": 37.7145,
+      "maxX": 39.1355,
+      "minZ": 10.7663,
+      "maxZ": 11.2738,
+      "height": 0.812
+    },
+    {
+      "id": "game_airhockey",
+      "minX": 13.5575,
+      "maxX": 15.4425,
+      "minZ": 5.8725,
+      "maxZ": 6.8875,
+      "height": 0.8845
+    },
+    {
+      "id": "game_arcade_1",
+      "minX": 19.1907,
+      "maxX": 20.2057,
+      "minZ": 0.928,
+      "maxZ": 1.682,
+      "height": 1.74
+    },
+    {
+      "id": "game_arcade_2",
+      "minX": 19.1907,
+      "maxX": 20.2057,
+      "minZ": 2.088,
+      "maxZ": 2.842,
+      "height": 1.74
+    },
+    {
+      "id": "game_arcade_3",
+      "minX": 19.1907,
+      "maxX": 20.2057,
+      "minZ": 3.248,
+      "maxZ": 4.002,
+      "height": 1.74
+    },
+    {
+      "id": "game_arcade_4",
+      "minX": 19.1907,
+      "maxX": 20.2057,
+      "minZ": 4.408,
+      "maxZ": 5.162,
+      "height": 1.74
+    },
+    {
+      "id": "game_arcade_5",
+      "minX": 19.1907,
+      "maxX": 20.2057,
+      "minZ": 5.568,
+      "maxZ": 6.322,
+      "height": 1.74
+    },
+    {
+      "id": "game_arcade_6",
+      "minX": 19.1907,
+      "maxX": 20.2057,
+      "minZ": 6.728,
+      "maxZ": 7.482,
+      "height": 1.74
+    },
+    {
+      "id": "game_bar_stool_1",
+      "minX": 9.0962,
+      "maxX": 9.4638,
+      "minZ": 1.624,
+      "maxZ": 2.001,
+      "height": 0.783
+    },
+    {
+      "id": "game_bar_stool_2",
+      "minX": 9.8212,
+      "maxX": 10.1888,
+      "minZ": 1.624,
+      "maxZ": 2.001,
+      "height": 0.783
+    },
+    {
+      "id": "game_bar_stool_3",
+      "minX": 10.5462,
+      "maxX": 10.9138,
+      "minZ": 1.624,
+      "maxZ": 2.001,
+      "height": 0.783
+    },
+    {
+      "id": "game_beanbag_1",
+      "minX": 16.7442,
+      "maxX": 17.7658,
+      "minZ": 7.1681,
+      "maxZ": 8.2019,
+      "height": 0.667
+    },
+    {
+      "id": "game_beanbag_2",
+      "minX": 18.1942,
+      "maxX": 19.2158,
+      "minZ": 7.1681,
+      "maxZ": 8.2019,
+      "height": 0.667
+    },
+    {
+      "id": "game_billiard",
+      "minX": 8.8421,
+      "maxX": 11.4115,
+      "minZ": 4.466,
+      "maxZ": 5.974,
+      "height": 0.9309
+    },
+    {
+      "id": "game_couch",
+      "minX": 16.0805,
+      "maxX": 17.5595,
+      "minZ": 0.4277,
+      "maxZ": 1.2166,
+      "height": 0.8065
+    },
+    {
+      "id": "game_foosball",
+      "minX": 13.9925,
+      "maxX": 15.5875,
+      "minZ": 2.0663,
+      "maxZ": 3.4438,
+      "height": 0.899
+    },
+    {
+      "id": "game_fridge",
+      "minX": 7.917,
+      "maxX": 8.903,
+      "minZ": 0.3045,
+      "maxZ": 1.4088,
+      "height": 1.798
+    },
+    {
+      "id": "game_lamp",
+      "minX": 18.0235,
+      "maxX": 18.5165,
+      "minZ": 0.4785,
+      "maxZ": 0.9715,
+      "height": 1.2424
+    },
+    {
+      "id": "game_pingpong",
+      "minX": 9.483,
+      "maxX": 11.687,
+      "minZ": 8.0475,
+      "maxZ": 9.3525,
+      "height": 0.8845
+    },
+    {
+      "id": "game_plant_1",
+      "minX": 19.2823,
+      "maxX": 19.8664,
+      "minZ": 9.198,
+      "maxZ": 9.6589,
+      "height": 1.0137
+    },
+    {
+      "id": "game_plant_2",
+      "minX": 6.2323,
+      "maxX": 6.8164,
+      "minZ": 9.198,
+      "maxZ": 9.6589,
+      "height": 1.0137
+    },
+    {
+      "id": "game_plant_3",
+      "minX": 19.384,
+      "maxX": 19.7679,
+      "minZ": 0.4864,
+      "maxZ": 0.8175,
+      "height": 0.8989
+    },
+    {
+      "id": "game_plant_4",
+      "minX": 12.7573,
+      "maxX": 13.3414,
+      "minZ": 9.2705,
+      "maxZ": 9.7314,
+      "height": 1.0137
+    },
+    {
+      "id": "game_plant_5",
+      "minX": 6.334,
+      "maxX": 6.7179,
+      "minZ": 3.4589,
+      "maxZ": 3.79,
+      "height": 0.8989
+    },
+    {
+      "id": "game_snackbar",
+      "minX": 8.9175,
+      "maxX": 11.0925,
+      "minZ": 0.4712,
+      "maxZ": 1.2688,
+      "height": 1.247
+    },
+    {
+      "id": "game_table",
+      "minX": 16.4503,
+      "maxX": 17.1898,
+      "minZ": 1.2209,
+      "maxZ": 2.4041,
+      "height": 0.3915
+    },
+    {
+      "id": "game_tv",
+      "minX": 17.226,
+      "maxX": 18.734,
+      "minZ": 9.3235,
+      "maxZ": 9.8165,
+      "height": 1.3195
+    },
+    {
+      "id": "game_vending",
+      "minX": 6.815,
+      "maxX": 7.685,
+      "minZ": 0.3335,
+      "maxZ": 1.0875,
+      "height": 1.885
+    },
+    {
+      "id": "hedge_s",
+      "minX": -24.65,
+      "maxX": -2.9,
+      "minZ": 26.3465,
+      "maxZ": 26.8685,
+      "height": 0.551
+    },
+    {
+      "id": "hedge_w",
+      "minX": -25.4185,
+      "maxX": -24.8965,
+      "minZ": 10.15,
+      "maxZ": 26.1,
+      "height": 0.551
+    },
+    {
+      "id": "jacuzzi",
+      "minX": -8.2215,
+      "maxX": -5.1185,
+      "minZ": 13.8185,
+      "maxZ": 17.2115,
+      "height": 0.522
+    },
+    {
+      "id": "jacuzzi_planter_1",
+      "minX": -7.3805,
+      "maxX": -5.9595,
+      "minZ": 12.7963,
+      "maxZ": 13.3038,
+      "height": 0.812
+    },
+    {
+      "id": "jacuzzi_towels",
+      "minX": -4.7125,
+      "maxX": -4.2775,
+      "minZ": 14.355,
+      "maxZ": 14.645,
+      "height": 0.29
+    },
+    {
+      "id": "joyce_bin_1",
+      "minX": -22.4459,
+      "maxX": -22.2141,
+      "minZ": -6.7889,
+      "maxZ": -6.5511,
+      "height": 0.3118
+    },
+    {
+      "id": "joyce_bin_2",
+      "minX": -13.4559,
+      "maxX": -13.2241,
+      "minZ": -11.5739,
+      "maxZ": -11.3361,
+      "height": 0.3118
+    },
+    {
+      "id": "joyce_boxes",
+      "minX": -22.3702,
+      "maxX": -21.1624,
+      "minZ": -4.5327,
+      "maxZ": -3.8465,
+      "height": 0.667
+    },
+    {
+      "id": "joyce_chair_1",
+      "minX": -21.0312,
+      "maxX": -20.4949,
+      "minZ": -8.1622,
+      "maxZ": -7.595,
+      "height": 0.8483
+    },
+    {
+      "id": "joyce_chair_2",
+      "minX": -19.053,
+      "maxX": -18.5745,
+      "minZ": -8.1461,
+      "maxZ": -7.6633,
+      "height": 0.8193
+    },
+    {
+      "id": "joyce_chair_3",
+      "minX": -17.1109,
+      "maxX": -16.5999,
+      "minZ": -8.1622,
+      "maxZ": -7.6472,
+      "height": 0.8193
+    },
+    {
+      "id": "joyce_chair_4",
+      "minX": -15.1676,
+      "maxX": -14.6265,
+      "minZ": -8.1772,
+      "maxZ": -7.6324,
+      "height": 0.8193
+    },
+    {
+      "id": "joyce_chair_5",
+      "minX": -15.1676,
+      "maxX": -14.6265,
+      "minZ": -10.3476,
+      "maxZ": -9.8028,
+      "height": 0.8193
+    },
+    {
+      "id": "joyce_chair_6",
+      "minX": -17.1326,
+      "maxX": -16.5963,
+      "minZ": -10.385,
+      "maxZ": -9.8178,
+      "height": 0.8483
+    },
+    {
+      "id": "joyce_chair_7",
+      "minX": -19.053,
+      "maxX": -18.5745,
+      "minZ": -10.3168,
+      "maxZ": -9.8339,
+      "height": 0.8193
+    },
+    {
+      "id": "joyce_chair_8",
+      "minX": -21.0276,
+      "maxX": -20.5166,
+      "minZ": -10.3328,
+      "maxZ": -9.8178,
+      "height": 0.8193
+    },
+    {
+      "id": "joyce_coatrack",
+      "minX": -24.1954,
+      "maxX": -23.7365,
+      "minZ": -4.553,
+      "maxZ": -4.147,
+      "height": 1.74
+    },
+    {
+      "id": "joyce_cooler",
+      "minX": -11.7595,
+      "maxX": -11.4405,
+      "minZ": -13.3545,
+      "maxZ": -13.0065,
+      "height": 1.1455
+    },
+    {
+      "id": "joyce_cubback_1",
+      "minX": -21.7935,
+      "maxX": -19.749,
+      "minZ": -9.0407,
+      "maxZ": -8.9429,
+      "height": 1.2753
+    },
+    {
+      "id": "joyce_cubback_2",
+      "minX": -19.836,
+      "maxX": -17.7915,
+      "minZ": -9.0407,
+      "maxZ": -8.9392,
+      "height": 1.2753
+    },
+    {
+      "id": "joyce_cubback_3",
+      "minX": -17.8785,
+      "maxX": -15.834,
+      "minZ": -9.0407,
+      "maxZ": -8.9392,
+      "height": 1.2753
+    },
+    {
+      "id": "joyce_cubback_4",
+      "minX": -15.921,
+      "maxX": -13.8765,
+      "minZ": -9.0407,
+      "maxZ": -8.9392,
+      "height": 1.2753
+    },
+    {
+      "id": "joyce_cubside_1",
+      "minX": -21.8008,
+      "maxX": -21.6847,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "joyce_cubside_2",
+      "minX": -19.8433,
+      "maxX": -19.7272,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "joyce_cubside_3",
+      "minX": -17.8858,
+      "maxX": -17.7698,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "joyce_cubside_4",
+      "minX": -15.9283,
+      "maxX": -15.8123,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "joyce_cubside_4_end",
+      "minX": -13.9708,
+      "maxX": -13.8548,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "joyce_cubside_5",
+      "minX": -13.9853,
+      "maxX": -13.8693,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "joyce_cubside_6",
+      "minX": -15.9428,
+      "maxX": -15.8268,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "joyce_cubside_7",
+      "minX": -17.9003,
+      "maxX": -17.7843,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "joyce_cubside_8",
+      "minX": -19.8577,
+      "maxX": -19.7417,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "joyce_cubside_8_end",
+      "minX": -21.8153,
+      "maxX": -21.6992,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "joyce_desk_1",
+      "minX": -21.466,
+      "maxX": -20.0499,
+      "minZ": -8.874,
+      "maxZ": -8.1424,
+      "height": 1.193
+    },
+    {
+      "id": "joyce_desk_2",
+      "minX": -19.5194,
+      "maxX": -18.125,
+      "minZ": -8.874,
+      "maxZ": -8.149,
+      "height": 1.193
+    },
+    {
+      "id": "joyce_desk_3",
+      "minX": -17.545,
+      "maxX": -16.1458,
+      "minZ": -8.874,
+      "maxZ": -8.149,
+      "height": 1.193
+    },
+    {
+      "id": "joyce_desk_4",
+      "minX": -15.6068,
+      "maxX": -14.1883,
+      "minZ": -8.874,
+      "maxZ": -8.1321,
+      "height": 1.193
+    },
+    {
+      "id": "joyce_desk_5",
+      "minX": -15.6093,
+      "maxX": -14.21,
+      "minZ": -9.8323,
+      "maxZ": -9.106,
+      "height": 1.193
+    },
+    {
+      "id": "joyce_desk_6",
+      "minX": -17.5668,
+      "maxX": -16.1675,
+      "minZ": -9.8359,
+      "maxZ": -9.0632,
+      "height": 1.193
+    },
+    {
+      "id": "joyce_desk_7",
+      "minX": -19.5243,
+      "maxX": -18.0998,
+      "minZ": -9.833,
+      "maxZ": -9.106,
+      "height": 1.193
+    },
+    {
+      "id": "joyce_desk_8",
+      "minX": -21.46,
+      "maxX": -20.0743,
+      "minZ": -9.8384,
+      "maxZ": -9.106,
+      "height": 1.193
+    },
+    {
+      "id": "joyce_fan",
+      "minX": -11.9879,
+      "maxX": -11.5021,
+      "minZ": -8.3975,
+      "maxZ": -7.8425,
+      "height": 1.479
+    },
+    {
+      "id": "joyce_file_0",
+      "minX": -24.5123,
+      "maxX": -23.7902,
+      "minZ": -13.2095,
+      "maxZ": -12.6005,
+      "height": 1.392
+    },
+    {
+      "id": "joyce_file_1",
+      "minX": -24.5123,
+      "maxX": -23.7902,
+      "minZ": -12.4845,
+      "maxZ": -11.8755,
+      "height": 0.957
+    },
+    {
+      "id": "joyce_file_2",
+      "minX": -24.5123,
+      "maxX": -23.7902,
+      "minZ": -11.7595,
+      "maxZ": -11.1505,
+      "height": 1.102
+    },
+    {
+      "id": "joyce_file_3",
+      "minX": -24.5123,
+      "maxX": -24.0483,
+      "minZ": -10.6792,
+      "maxZ": -9.3308,
+      "height": 2.0155
+    },
+    {
+      "id": "joyce_file_4",
+      "minX": -24.5123,
+      "maxX": -24.0483,
+      "minZ": -9.2292,
+      "maxZ": -7.8808,
+      "height": 2.0155
+    },
+    {
+      "id": "joyce_file_5",
+      "minX": -24.5123,
+      "maxX": -23.7902,
+      "minZ": -7.482,
+      "maxZ": -6.873,
+      "height": 1.392
+    },
+    {
+      "id": "joyce_file_6",
+      "minX": -24.5123,
+      "maxX": -23.7902,
+      "minZ": -6.757,
+      "maxZ": -6.148,
+      "height": 0.957
+    },
+    {
+      "id": "joyce_plant_1",
+      "minX": -24.2177,
+      "maxX": -23.6336,
+      "minZ": -5.592,
+      "maxZ": -5.1311,
+      "height": 1.0137
+    },
+    {
+      "id": "joyce_plant_2",
+      "minX": -11.791,
+      "maxX": -11.4071,
+      "minZ": -6.8361,
+      "maxZ": -6.505,
+      "height": 0.8989
+    },
+    {
+      "id": "joyce_plant_3",
+      "minX": -13.9227,
+      "maxX": -13.3386,
+      "minZ": -13.4945,
+      "maxZ": -13.0336,
+      "height": 1.0137
+    },
+    {
+      "id": "joyce_printer",
+      "minX": -11.7769,
+      "maxX": -11.0127,
+      "minZ": -11.9625,
+      "maxZ": -10.0775,
+      "height": 1.1673
+    },
+    {
+      "id": "kitchen_bin",
+      "minX": -23.1709,
+      "maxX": -22.9391,
+      "minZ": 9.3061,
+      "maxZ": 9.5439,
+      "height": 0.3118
+    },
+    {
+      "id": "kitchen_chair_1_1",
+      "minX": -18.1649,
+      "maxX": -17.7723,
+      "minZ": 7.0651,
+      "maxZ": 7.4349,
+      "height": 0.7986
+    },
+    {
+      "id": "kitchen_chair_1_2",
+      "minX": -19.0349,
+      "maxX": -18.6651,
+      "minZ": 6.1723,
+      "maxZ": 6.5649,
+      "height": 0.7986
+    },
+    {
+      "id": "kitchen_chair_1_3",
+      "minX": -19.9277,
+      "maxX": -19.5351,
+      "minZ": 7.0651,
+      "maxZ": 7.4349,
+      "height": 0.7986
+    },
+    {
+      "id": "kitchen_chair_1_4",
+      "minX": -19.0349,
+      "maxX": -18.6651,
+      "minZ": 7.9351,
+      "maxZ": 8.3277,
+      "height": 0.7986
+    },
+    {
+      "id": "kitchen_chair_2_1",
+      "minX": -15.0163,
+      "maxX": -14.4773,
+      "minZ": 5.7772,
+      "maxZ": 6.3163,
+      "height": 0.7986
+    },
+    {
+      "id": "kitchen_chair_2_2",
+      "minX": -16.2628,
+      "maxX": -15.7237,
+      "minZ": 5.7773,
+      "maxZ": 6.3163,
+      "height": 0.7986
+    },
+    {
+      "id": "kitchen_chair_2_3",
+      "minX": -16.2627,
+      "maxX": -15.7237,
+      "minZ": 7.0237,
+      "maxZ": 7.5628,
+      "height": 0.7986
+    },
+    {
+      "id": "kitchen_chair_2_4",
+      "minX": -15.0163,
+      "maxX": -14.4772,
+      "minZ": 7.0237,
+      "maxZ": 7.5627,
+      "height": 0.7986
+    },
+    {
+      "id": "kitchen_coffeebar",
+      "minX": -19.6475,
+      "maxX": -16.8925,
+      "minZ": 1.45,
+      "maxZ": 2.32,
+      "height": 1.566
+    },
+    {
+      "id": "kitchen_cooler",
+      "minX": -13.9635,
+      "maxX": -13.6155,
+      "minZ": 4.1905,
+      "maxZ": 4.5095,
+      "height": 1.1455
+    },
+    {
+      "id": "kitchen_counters",
+      "minX": -24.534,
+      "maxX": -23.4181,
+      "minZ": 0.377,
+      "maxZ": 7.279,
+      "height": 1.798
+    },
+    {
+      "id": "kitchen_crate",
+      "minX": -24.3838,
+      "maxX": -23.1762,
+      "minZ": 8.6762,
+      "maxZ": 9.8838,
+      "height": 0.4552
+    },
+    {
+      "id": "kitchen_plant_1",
+      "minX": -14.0677,
+      "maxX": -13.4836,
+      "minZ": 0.498,
+      "maxZ": 0.9589,
+      "height": 1.0137
+    },
+    {
+      "id": "kitchen_plant_2",
+      "minX": -13.966,
+      "maxX": -13.5821,
+      "minZ": 9.2589,
+      "maxZ": 9.59,
+      "height": 0.8989
+    },
+    {
+      "id": "kitchen_recycle",
+      "minX": -13.8983,
+      "maxX": -13.5068,
+      "minZ": 7.0107,
+      "maxZ": 8.0693,
+      "height": 0.654
+    },
+    {
+      "id": "kitchen_stool_1",
+      "minX": -19.3249,
+      "maxX": -18.9551,
+      "minZ": 2.6426,
+      "maxZ": 3.0124,
+      "height": 0.754
+    },
+    {
+      "id": "kitchen_stool_2",
+      "minX": -18.4549,
+      "maxX": -18.0851,
+      "minZ": 2.6426,
+      "maxZ": 3.0124,
+      "height": 0.754
+    },
+    {
+      "id": "kitchen_stool_3",
+      "minX": -17.5849,
+      "maxX": -17.2151,
+      "minZ": 2.6426,
+      "maxZ": 3.0124,
+      "height": 0.754
+    },
+    {
+      "id": "kitchen_table_1",
+      "minX": -19.5895,
+      "maxX": -18.1105,
+      "minZ": 6.5105,
+      "maxZ": 7.9895,
+      "height": 1.1766
+    },
+    {
+      "id": "kitchen_table_2",
+      "minX": -16.1095,
+      "maxX": -14.6305,
+      "minZ": 5.9305,
+      "maxZ": 7.4095,
+      "height": 1.1766
+    },
+    {
+      "id": "lamp_post_0",
+      "minX": 0.029,
+      "maxX": 0.406,
+      "minZ": 12.006,
+      "maxZ": 12.7745,
+      "height": 2.929
+    },
+    {
+      "id": "lamp_post_1",
+      "minX": 2.494,
+      "maxX": 2.871,
+      "minZ": 14.4855,
+      "maxZ": 15.254,
+      "height": 2.929
+    },
+    {
+      "id": "lamp_post_2",
+      "minX": 0.029,
+      "maxX": 0.406,
+      "minZ": 17.806,
+      "maxZ": 18.5745,
+      "height": 2.929
+    },
+    {
+      "id": "lamp_post_3",
+      "minX": 11.4115,
+      "maxX": 11.7885,
+      "minZ": 11.4405,
+      "maxZ": 12.209,
+      "height": 2.929
+    },
+    {
+      "id": "lamp_post_4",
+      "minX": 20.1115,
+      "maxX": 20.4885,
+      "minZ": 11.4405,
+      "maxZ": 12.209,
+      "height": 2.929
+    },
+    {
+      "id": "lamp_post_5",
+      "minX": 28.8115,
+      "maxX": 29.1885,
+      "minZ": 11.4405,
+      "maxZ": 12.209,
+      "height": 2.929
+    },
+    {
+      "id": "lamp_post_6",
+      "minX": 37.5115,
+      "maxX": 37.8885,
+      "minZ": 11.4405,
+      "maxZ": 12.209,
+      "height": 2.929
+    },
+    {
+      "id": "lobby_aquarium",
+      "minX": -2.5375,
+      "maxX": -1.9575,
+      "minZ": 2.755,
+      "maxZ": 4.205,
+      "height": 1.334
+    },
+    {
+      "id": "lobby_armchair_1",
+      "minX": 0.5234,
+      "maxX": 1.3123,
+      "minZ": 6.8063,
+      "maxZ": 7.6937,
+      "height": 0.8065
+    },
+    {
+      "id": "lobby_armchair_2",
+      "minX": -0.9512,
+      "maxX": -0.0638,
+      "minZ": 8.4985,
+      "maxZ": 9.2873,
+      "height": 0.8065
+    },
+    {
+      "id": "lobby_coffee",
+      "minX": -0.8773,
+      "maxX": -0.1377,
+      "minZ": 6.6584,
+      "maxZ": 7.8416,
+      "height": 0.3915
+    },
+    {
+      "id": "lobby_couch",
+      "minX": -2.2548,
+      "maxX": -1.4659,
+      "minZ": 6.5105,
+      "maxZ": 7.9895,
+      "height": 0.8065
+    },
+    {
+      "id": "lobby_plant_1",
+      "minX": -0.2927,
+      "maxX": 0.2914,
+      "minZ": 9.1255,
+      "maxZ": 9.5864,
+      "height": 1.0137
+    },
+    {
+      "id": "lobby_plant_2",
+      "minX": 2.6073,
+      "maxX": 3.1914,
+      "minZ": 9.1255,
+      "maxZ": 9.5864,
+      "height": 1.0137
+    },
+    {
+      "id": "lobby_plant_3",
+      "minX": 4.884,
+      "maxX": 5.2679,
+      "minZ": 0.5589,
+      "maxZ": 0.89,
+      "height": 0.8989
+    },
+    {
+      "id": "lobby_plant_4",
+      "minX": -2.4677,
+      "maxX": -1.8836,
+      "minZ": 0.498,
+      "maxZ": 0.9589,
+      "height": 1.0137
+    },
+    {
+      "id": "lobby_plant_5",
+      "minX": 4.7823,
+      "maxX": 5.3664,
+      "minZ": 9.198,
+      "maxZ": 9.6589,
+      "height": 1.0137
+    },
+    {
+      "id": "lobby_reception",
+      "minX": -0.1595,
+      "maxX": 2.8275,
+      "minZ": 2.1605,
+      "maxZ": 3.6685,
+      "height": 1.628
+    },
+    {
+      "id": "lobby_table",
+      "minX": -2.2765,
+      "maxX": -1.7835,
+      "minZ": 8.7435,
+      "maxZ": 9.2365,
+      "height": 0.493
+    },
+    {
+      "id": "lobby_umbrellas",
+      "minX": -0.9972,
+      "maxX": -0.7428,
+      "minZ": 9.2945,
+      "maxZ": 9.5555,
+      "height": 1.0404
+    },
+    {
+      "id": "lounge_armchair_1",
+      "minX": -9.8687,
+      "maxX": -8.9813,
+      "minZ": 2.5303,
+      "maxZ": 3.3191,
+      "height": 0.8065
+    },
+    {
+      "id": "lounge_armchair_2",
+      "minX": -9.8687,
+      "maxX": -8.9813,
+      "minZ": 7.1209,
+      "maxZ": 7.9097,
+      "height": 0.8065
+    },
+    {
+      "id": "lounge_beanbag_1",
+      "minX": -4.7545,
+      "maxX": -3.6555,
+      "minZ": 7.5742,
+      "maxZ": 8.6658,
+      "height": 0.667
+    },
+    {
+      "id": "lounge_beanbag_2",
+      "minX": -6.0208,
+      "maxX": -4.9992,
+      "minZ": 8.6181,
+      "maxZ": 9.6519,
+      "height": 0.667
+    },
+    {
+      "id": "lounge_bookcase",
+      "minX": -11.629,
+      "maxX": -9.831,
+      "minZ": 0.5075,
+      "maxZ": 0.9425,
+      "height": 2.03
+    },
+    {
+      "id": "lounge_couch_1",
+      "minX": -7.6691,
+      "maxX": -6.8802,
+      "minZ": 3.683,
+      "maxZ": 5.162,
+      "height": 0.8065
+    },
+    {
+      "id": "lounge_couch_2",
+      "minX": -7.6691,
+      "maxX": -6.8802,
+      "minZ": 5.278,
+      "maxZ": 6.757,
+      "height": 0.8065
+    },
+    {
+      "id": "lounge_guitar",
+      "minX": -12.47,
+      "maxX": -12.18,
+      "minZ": 7.6321,
+      "maxZ": 8.0279,
+      "height": 1.3195
+    },
+    {
+      "id": "lounge_lamp",
+      "minX": -6.0465,
+      "maxX": -5.5535,
+      "minZ": 9.1785,
+      "maxZ": 9.6715,
+      "height": 1.2424
+    },
+    {
+      "id": "lounge_lamp_2",
+      "minX": -6.4815,
+      "maxX": -5.9885,
+      "minZ": 6.7135,
+      "maxZ": 7.2065,
+      "height": 1.2424
+    },
+    {
+      "id": "lounge_plant_1",
+      "minX": -12.6177,
+      "maxX": -12.0336,
+      "minZ": 0.498,
+      "maxZ": 0.9589,
+      "height": 1.0137
+    },
+    {
+      "id": "lounge_plant_2",
+      "minX": -3.9177,
+      "maxX": -3.3336,
+      "minZ": 1.803,
+      "maxZ": 2.2639,
+      "height": 1.0137
+    },
+    {
+      "id": "lounge_plant_3",
+      "minX": -12.516,
+      "maxX": -12.1321,
+      "minZ": 9.2589,
+      "maxZ": 9.59,
+      "height": 0.8989
+    },
+    {
+      "id": "lounge_record",
+      "minX": -3.944,
+      "maxX": -3.306,
+      "minZ": 3.2335,
+      "maxZ": 3.8715,
+      "height": 0.6235
+    },
+    {
+      "id": "lounge_side_table",
+      "minX": -6.38,
+      "maxX": -5.8,
+      "minZ": 2.755,
+      "maxZ": 3.335,
+      "height": 0.464
+    },
+    {
+      "id": "lounge_table",
+      "minX": -9.7222,
+      "maxX": -8.9827,
+      "minZ": 4.6284,
+      "maxZ": 5.8116,
+      "height": 0.3915
+    },
+    {
+      "id": "lounge_tv",
+      "minX": -12.9413,
+      "maxX": -12.4483,
+      "minZ": 4.466,
+      "maxZ": 5.974,
+      "height": 1.3195
+    },
+    {
+      "id": "luffy_armchair",
+      "minX": -9.9398,
+      "maxX": -9.151,
+      "minZ": -6.8237,
+      "maxZ": -5.9363,
+      "height": 0.8065
+    },
+    {
+      "id": "luffy_bin_1",
+      "minX": -8.0909,
+      "maxX": -7.8591,
+      "minZ": -6.7889,
+      "maxZ": -6.5511,
+      "height": 0.3118
+    },
+    {
+      "id": "luffy_bin_2",
+      "minX": 3.2191,
+      "maxX": 3.4509,
+      "minZ": -11.5739,
+      "maxZ": -11.3361,
+      "height": 0.3118
+    },
+    {
+      "id": "luffy_boxes",
+      "minX": 3.4603,
+      "maxX": 4.6381,
+      "minZ": -13.5485,
+      "maxZ": -12.9552,
+      "height": 0.667
+    },
+    {
+      "id": "luffy_chair_1",
+      "minX": -6.5401,
+      "maxX": -5.999,
+      "minZ": -8.1772,
+      "maxZ": -7.6324,
+      "height": 0.8193
+    },
+    {
+      "id": "luffy_chair_10",
+      "minX": -6.5276,
+      "maxX": -6.0166,
+      "minZ": -10.3328,
+      "maxZ": -9.8178,
+      "height": 0.8193
+    },
+    {
+      "id": "luffy_chair_2",
+      "minX": -4.586,
+      "maxX": -4.0449,
+      "minZ": -8.1772,
+      "maxZ": -7.6324,
+      "height": 0.8193
+    },
+    {
+      "id": "luffy_chair_3",
+      "minX": -2.6162,
+      "maxX": -2.0799,
+      "minZ": -8.1622,
+      "maxZ": -7.595,
+      "height": 0.8483
+    },
+    {
+      "id": "luffy_chair_4",
+      "minX": -0.638,
+      "maxX": -0.1595,
+      "minZ": -8.1461,
+      "maxZ": -7.6633,
+      "height": 0.8193
+    },
+    {
+      "id": "luffy_chair_5",
+      "minX": 1.3041,
+      "maxX": 1.8151,
+      "minZ": -8.1622,
+      "maxZ": -7.6472,
+      "height": 0.8193
+    },
+    {
+      "id": "luffy_chair_6",
+      "minX": 1.2865,
+      "maxX": 1.8276,
+      "minZ": -10.3476,
+      "maxZ": -9.8028,
+      "height": 0.8193
+    },
+    {
+      "id": "luffy_chair_7",
+      "minX": -0.6891,
+      "maxX": -0.1195,
+      "minZ": -10.4009,
+      "maxZ": -9.8028,
+      "height": 0.8483
+    },
+    {
+      "id": "luffy_chair_8",
+      "minX": -2.6109,
+      "maxX": -2.0999,
+      "minZ": -10.3328,
+      "maxZ": -9.8178,
+      "height": 0.8193
+    },
+    {
+      "id": "luffy_chair_9",
+      "minX": -4.553,
+      "maxX": -4.0745,
+      "minZ": -10.3168,
+      "maxZ": -9.8339,
+      "height": 0.8193
+    },
+    {
+      "id": "luffy_coatrack",
+      "minX": -10.3479,
+      "maxX": -9.889,
+      "minZ": -4.553,
+      "maxZ": -4.147,
+      "height": 1.74
+    },
+    {
+      "id": "luffy_cooler",
+      "minX": -10.3095,
+      "maxX": -9.9905,
+      "minZ": -13.3545,
+      "maxZ": -13.0065,
+      "height": 1.1455
+    },
+    {
+      "id": "luffy_cubback_1",
+      "minX": -7.2935,
+      "maxX": -5.249,
+      "minZ": -9.0407,
+      "maxZ": -8.9392,
+      "height": 1.2753
+    },
+    {
+      "id": "luffy_cubback_2",
+      "minX": -5.336,
+      "maxX": -3.2915,
+      "minZ": -9.0407,
+      "maxZ": -8.9429,
+      "height": 1.2753
+    },
+    {
+      "id": "luffy_cubback_3",
+      "minX": -3.3785,
+      "maxX": -1.334,
+      "minZ": -9.0407,
+      "maxZ": -8.9392,
+      "height": 1.2753
+    },
+    {
+      "id": "luffy_cubback_4",
+      "minX": -1.421,
+      "maxX": 0.6235,
+      "minZ": -9.0407,
+      "maxZ": -8.9392,
+      "height": 1.2753
+    },
+    {
+      "id": "luffy_cubback_5",
+      "minX": 0.5365,
+      "maxX": 2.581,
+      "minZ": -9.0407,
+      "maxZ": -8.9392,
+      "height": 1.2753
+    },
+    {
+      "id": "luffy_cubside_1",
+      "minX": -7.3007,
+      "maxX": -7.1848,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_10",
+      "minX": -5.3578,
+      "maxX": -5.2418,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_10_end",
+      "minX": -7.3152,
+      "maxX": -7.1992,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_2",
+      "minX": -5.3433,
+      "maxX": -5.2273,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_3",
+      "minX": -3.3858,
+      "maxX": -3.2698,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_4",
+      "minX": -1.4283,
+      "maxX": -1.3123,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_5",
+      "minX": 0.5293,
+      "maxX": 0.6453,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_5_end",
+      "minX": 2.4868,
+      "maxX": 2.6028,
+      "minZ": -8.9538,
+      "maxZ": -7.4458,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_6",
+      "minX": 2.4722,
+      "maxX": 2.5883,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_7",
+      "minX": 0.5147,
+      "maxX": 0.6308,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_8",
+      "minX": -1.4428,
+      "maxX": -1.3268,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_cubside_9",
+      "minX": -3.4003,
+      "maxX": -3.2843,
+      "minZ": -10.5343,
+      "maxZ": -9.0262,
+      "height": 1.2941
+    },
+    {
+      "id": "luffy_desk_1",
+      "minX": -6.9793,
+      "maxX": -5.5607,
+      "minZ": -8.874,
+      "maxZ": -8.1321,
+      "height": 1.193
+    },
+    {
+      "id": "luffy_desk_10",
+      "minX": -6.9818,
+      "maxX": -5.5825,
+      "minZ": -9.8323,
+      "maxZ": -9.106,
+      "height": 1.193
+    },
+    {
+      "id": "luffy_desk_2",
+      "minX": -5.0025,
+      "maxX": -3.6032,
+      "minZ": -8.874,
+      "maxZ": -8.1477,
+      "height": 1.193
+    },
+    {
+      "id": "luffy_desk_3",
+      "minX": -3.045,
+      "maxX": -1.6458,
+      "minZ": -8.9168,
+      "maxZ": -8.1441,
+      "height": 1.193
+    },
+    {
+      "id": "luffy_desk_4",
+      "minX": -1.1127,
+      "maxX": 0.3118,
+      "minZ": -8.874,
+      "maxZ": -8.147,
+      "height": 1.193
+    },
+    {
+      "id": "luffy_desk_5",
+      "minX": 0.8618,
+      "maxX": 2.2475,
+      "minZ": -8.874,
+      "maxZ": -8.1416,
+      "height": 1.193
+    },
+    {
+      "id": "luffy_desk_6",
+      "minX": 0.8374,
+      "maxX": 2.2535,
+      "minZ": -9.8376,
+      "maxZ": -9.106,
+      "height": 1.193
+    },
+    {
+      "id": "luffy_desk_7",
+      "minX": -1.0875,
+      "maxX": 0.3069,
+      "minZ": -9.831,
+      "maxZ": -9.106,
+      "height": 1.193
+    },
+    {
+      "id": "luffy_desk_8",
+      "minX": -3.0668,
+      "maxX": -1.6675,
+      "minZ": -9.831,
+      "maxZ": -9.106,
+      "height": 1.193
+    },
+    {
+      "id": "luffy_desk_9",
+      "minX": -5.0243,
+      "maxX": -3.6057,
+      "minZ": -9.8479,
+      "maxZ": -9.106,
+      "height": 1.193
+    },
+    {
+      "id": "luffy_fan",
+      "minX": 3.6375,
+      "maxX": 4.1925,
+      "minZ": -4.5929,
+      "maxZ": -4.1071,
+      "height": 1.479
+    },
+    {
+      "id": "luffy_file_0",
+      "minX": 5.9233,
+      "maxX": 6.3872,
+      "minZ": -13.4342,
+      "maxZ": -12.0858,
+      "height": 2.0155
+    },
+    {
+      "id": "luffy_file_1",
+      "minX": 5.6652,
+      "maxX": 6.3873,
+      "minZ": -11.687,
+      "maxZ": -11.078,
+      "height": 1.102
+    },
+    {
+      "id": "luffy_file_2",
+      "minX": 5.6652,
+      "maxX": 6.3873,
+      "minZ": -10.962,
+      "maxZ": -10.353,
+      "height": 1.392
+    },
+    {
+      "id": "luffy_file_3",
+      "minX": 5.6652,
+      "maxX": 6.3873,
+      "minZ": -10.237,
+      "maxZ": -9.628,
+      "height": 0.957
+    },
+    {
+      "id": "luffy_file_4",
+      "minX": 5.9233,
+      "maxX": 6.3872,
+      "minZ": -9.2292,
+      "maxZ": -7.8808,
+      "height": 2.0155
+    },
+    {
+      "id": "luffy_plant_1",
+      "minX": -10.4427,
+      "maxX": -9.8586,
+      "minZ": -12.117,
+      "maxZ": -11.6561,
+      "height": 1.0137
+    },
+    {
+      "id": "luffy_plant_2",
+      "minX": 5.5073,
+      "maxX": 6.0914,
+      "minZ": -4.577,
+      "maxZ": -4.1161,
+      "height": 1.0137
+    },
+    {
+      "id": "luffy_printer",
+      "minX": 5.6231,
+      "maxX": 6.3873,
+      "minZ": -7.1775,
+      "maxZ": -5.2925,
+      "height": 1.1673
+    },
+    {
+      "id": "meeting_chair_1",
+      "minX": 9.8926,
+      "maxX": 10.2624,
+      "minZ": -7.9279,
+      "maxZ": -7.5112,
+      "height": 0.8234
+    },
+    {
+      "id": "meeting_chair_10",
+      "minX": 14.0976,
+      "maxX": 14.5143,
+      "minZ": -8.8849,
+      "maxZ": -8.5151,
+      "height": 0.8234
+    },
+    {
+      "id": "meeting_chair_2",
+      "minX": 10.9076,
+      "maxX": 11.2774,
+      "minZ": -7.9279,
+      "maxZ": -7.5112,
+      "height": 0.8234
+    },
+    {
+      "id": "meeting_chair_3",
+      "minX": 11.9226,
+      "maxX": 12.2924,
+      "minZ": -7.9279,
+      "maxZ": -7.5112,
+      "height": 0.8234
+    },
+    {
+      "id": "meeting_chair_4",
+      "minX": 12.9376,
+      "maxX": 13.3074,
+      "minZ": -7.9279,
+      "maxZ": -7.5112,
+      "height": 0.8234
+    },
+    {
+      "id": "meeting_chair_5",
+      "minX": 9.8926,
+      "maxX": 10.2624,
+      "minZ": -9.8888,
+      "maxZ": -9.4721,
+      "height": 0.8234
+    },
+    {
+      "id": "meeting_chair_6",
+      "minX": 10.9076,
+      "maxX": 11.2774,
+      "minZ": -9.8888,
+      "maxZ": -9.4721,
+      "height": 0.8234
+    },
+    {
+      "id": "meeting_chair_7",
+      "minX": 11.9226,
+      "maxX": 12.2924,
+      "minZ": -9.8888,
+      "maxZ": -9.4721,
+      "height": 0.8234
+    },
+    {
+      "id": "meeting_chair_8",
+      "minX": 12.9376,
+      "maxX": 13.3074,
+      "minZ": -9.8888,
+      "maxZ": -9.4721,
+      "height": 0.8234
+    },
+    {
+      "id": "meeting_chair_9",
+      "minX": 8.6857,
+      "maxX": 9.1024,
+      "minZ": -8.8849,
+      "maxZ": -8.5151,
+      "height": 0.8234
+    },
+    {
+      "id": "meeting_cooler",
+      "minX": 15.7905,
+      "maxX": 16.1095,
+      "minZ": -4.3645,
+      "maxZ": -4.0165,
+      "height": 1.1455
+    },
+    {
+      "id": "meeting_credenza",
+      "minX": 16.0435,
+      "maxX": 16.5373,
+      "minZ": -9.193,
+      "maxZ": -8.1865,
+      "height": 0.9007
+    },
+    {
+      "id": "meeting_plant_1",
+      "minX": 6.9573,
+      "maxX": 7.5414,
+      "minZ": -13.422,
+      "maxZ": -12.9611,
+      "height": 1.0137
+    },
+    {
+      "id": "meeting_plant_2",
+      "minX": 15.6573,
+      "maxX": 16.2414,
+      "minZ": -13.422,
+      "maxZ": -12.9611,
+      "height": 1.0137
+    },
+    {
+      "id": "meeting_table",
+      "minX": 9.425,
+      "maxX": 13.775,
+      "minZ": -9.3888,
+      "maxZ": -8.0113,
+      "height": 0.816
+    },
+    {
+      "id": "outdoor_armchair_1",
+      "minX": -10.5198,
+      "maxX": -9.731,
+      "minZ": 23.2638,
+      "maxZ": 24.1512,
+      "height": 0.8065
+    },
+    {
+      "id": "outdoor_armchair_2",
+      "minX": -6.5091,
+      "maxX": -5.7203,
+      "minZ": 23.2638,
+      "maxZ": 24.1512,
+      "height": 0.8065
+    },
+    {
+      "id": "outdoor_bar",
+      "minX": -16.4575,
+      "maxX": -14.2825,
+      "minZ": 24.5413,
+      "maxZ": 25.3388,
+      "height": 1.247
+    },
+    {
+      "id": "outdoor_firepit",
+      "minX": -8.7725,
+      "maxX": -7.4675,
+      "minZ": 23.055,
+      "maxZ": 24.36,
+      "height": 0.435
+    },
+    {
+      "id": "outdoor_palm_1",
+      "minX": -24.877,
+      "maxX": -22.6886,
+      "minZ": 10.3073,
+      "maxZ": 11.7445,
+      "height": 3.1913
+    },
+    {
+      "id": "outdoor_palm_2",
+      "minX": -24.9352,
+      "maxX": -22.6173,
+      "minZ": 23.9299,
+      "maxZ": 26.5407,
+      "height": 3.1913
+    },
+    {
+      "id": "outdoor_palm_3",
+      "minX": -4.9528,
+      "maxX": -2.5743,
+      "minZ": 9.7105,
+      "maxZ": 12.328,
+      "height": 3.1913
+    },
+    {
+      "id": "outdoor_palm_4",
+      "minX": -23.3128,
+      "maxX": -21.0522,
+      "minZ": 21.8391,
+      "maxZ": 23.3889,
+      "height": 3.1913
+    },
+    {
+      "id": "outdoor_palm_5",
+      "minX": -4.8996,
+      "maxX": -2.6485,
+      "minZ": 23.9264,
+      "maxZ": 26.5234,
+      "height": 3.1913
+    },
+    {
+      "id": "outdoor_palm_6",
+      "minX": -12.5327,
+      "maxX": -10.1002,
+      "minZ": 24.0676,
+      "maxZ": 26.6845,
+      "height": 3.1913
+    },
+    {
+      "id": "outdoor_planter_1",
+      "minX": -24.0338,
+      "maxX": -23.5263,
+      "minZ": 13.4995,
+      "maxZ": 14.9205,
+      "height": 0.812
+    },
+    {
+      "id": "outdoor_planter_2",
+      "minX": -24.0338,
+      "maxX": -23.5263,
+      "minZ": 16.6895,
+      "maxZ": 18.1105,
+      "height": 0.812
+    },
+    {
+      "id": "outdoor_planter_3",
+      "minX": -24.0338,
+      "maxX": -23.5263,
+      "minZ": 19.8795,
+      "maxZ": 21.3005,
+      "height": 0.812
+    },
+    {
+      "id": "outdoor_planter_4",
+      "minX": -4.0237,
+      "maxX": -3.5162,
+      "minZ": 18.7195,
+      "maxZ": 20.1405,
+      "height": 0.812
+    },
+    {
+      "id": "outdoor_sofa",
+      "minX": -9.4105,
+      "maxX": -6.8295,
+      "minZ": 20.9525,
+      "maxZ": 21.8225,
+      "height": 0.638
+    },
+    {
+      "id": "outdoor_stool_1",
+      "minX": -16.2788,
+      "maxX": -15.9112,
+      "minZ": 23.8815,
+      "maxZ": 24.2585,
+      "height": 0.783
+    },
+    {
+      "id": "outdoor_stool_2",
+      "minX": -15.5538,
+      "maxX": -15.1862,
+      "minZ": 23.8815,
+      "maxZ": 24.2585,
+      "height": 0.783
+    },
+    {
+      "id": "outdoor_stool_3",
+      "minX": -14.8288,
+      "maxX": -14.4612,
+      "minZ": 23.8815,
+      "maxZ": 24.2585,
+      "height": 0.783
+    },
+    {
+      "id": "pool",
+      "minX": -21.025,
+      "maxX": -10.875,
+      "minZ": 13.92,
+      "maxZ": 18.27,
+      "height": -0.1305
+    },
+    {
+      "id": "pool_lounger_1",
+      "minX": -20.242,
+      "maxX": -19.778,
+      "minZ": 19.546,
+      "maxZ": 20.735,
+      "height": 0.3915
+    },
+    {
+      "id": "pool_lounger_2",
+      "minX": -18.647,
+      "maxX": -18.183,
+      "minZ": 19.546,
+      "maxZ": 20.735,
+      "height": 0.3915
+    },
+    {
+      "id": "pool_lounger_3",
+      "minX": -13.862,
+      "maxX": -13.398,
+      "minZ": 19.546,
+      "maxZ": 20.735,
+      "height": 0.3915
+    },
+    {
+      "id": "pool_lounger_4",
+      "minX": -12.267,
+      "maxX": -11.803,
+      "minZ": 19.546,
+      "maxZ": 20.735,
+      "height": 0.3915
+    },
+    {
+      "id": "pool_side_table_1",
+      "minX": -19.14,
+      "maxX": -18.56,
+      "minZ": 21.0975,
+      "maxZ": 21.6775,
+      "height": 0.464
+    },
+    {
+      "id": "pool_side_table_2",
+      "minX": -12.76,
+      "maxX": -12.18,
+      "minZ": 21.0975,
+      "maxZ": 21.6775,
+      "height": 0.464
+    },
+    {
+      "id": "pool_towels",
+      "minX": -16.1894,
+      "maxX": -15.7106,
+      "minZ": 20.4094,
+      "maxZ": 20.7706,
+      "height": 0.29
+    },
+    {
+      "id": "server_boxes",
+      "minX": 30.0705,
+      "maxX": 31.3049,
+      "minZ": 1.0932,
+      "maxZ": 2.0922,
+      "height": 0.667
+    },
+    {
+      "id": "server_chair",
+      "minX": 31.0808,
+      "maxX": 31.5593,
+      "minZ": 9.3699,
+      "maxZ": 9.8527,
+      "height": 0.8193
+    },
+    {
+      "id": "server_console",
+      "minX": 30.305,
+      "maxX": 32.335,
+      "minZ": 8.555,
+      "maxZ": 9.425,
+      "height": 1.193
+    },
+    {
+      "id": "server_crac_1",
+      "minX": 40.2882,
+      "maxX": 41.1873,
+      "minZ": 3.625,
+      "maxZ": 5.075,
+      "height": 2.175
+    },
+    {
+      "id": "server_crac_2",
+      "minX": 40.2882,
+      "maxX": 41.1873,
+      "minZ": 7.395,
+      "maxZ": 8.845,
+      "height": 2.175
+    },
+    {
+      "id": "server_firetank",
+      "minX": 40.368,
+      "maxX": 40.832,
+      "minZ": 0.493,
+      "maxZ": 0.9635,
+      "height": 1.769
+    },
+    {
+      "id": "server_row_0",
+      "minX": 32.915,
+      "maxX": 39.179,
+      "minZ": 2.3925,
+      "maxZ": 3.4583,
+      "height": 2.3345
+    },
+    {
+      "id": "server_row_1",
+      "minX": 32.915,
+      "maxX": 39.179,
+      "minZ": 5.1475,
+      "maxZ": 6.2133,
+      "height": 2.3345
+    },
+    {
+      "id": "server_row_2",
+      "minX": 32.915,
+      "maxX": 39.179,
+      "minZ": 7.9025,
+      "maxZ": 8.9683,
+      "height": 2.3345
+    },
+    {
+      "id": "studiofoto_cabinet",
+      "minX": 20.9016,
+      "maxX": 21.4181,
+      "minZ": 0.551,
+      "maxZ": 1.0952,
+      "height": 0.7974
+    },
+    {
+      "id": "studiofoto_camera",
+      "minX": 24.3804,
+      "maxX": 24.824,
+      "minZ": 4.988,
+      "maxZ": 5.2635,
+      "height": 1.2978
+    },
+    {
+      "id": "studiofoto_light_1",
+      "minX": 26.0704,
+      "maxX": 26.7096,
+      "minZ": 2.8548,
+      "maxZ": 3.5252,
+      "height": 1.595
+    },
+    {
+      "id": "studiofoto_light_2",
+      "minX": 26.0704,
+      "maxX": 26.7096,
+      "minZ": 6.6248,
+      "maxZ": 7.2952,
+      "height": 1.595
+    },
+    {
+      "id": "studiofoto_makeup",
+      "minX": 22.1125,
+      "maxX": 23.5625,
+      "minZ": 0.4712,
+      "maxZ": 1.1238,
+      "height": 1.7077
+    },
+    {
+      "id": "studiofoto_makeup_chair",
+      "minX": 22.5983,
+      "maxX": 23.0768,
+      "minZ": 1.4384,
+      "maxZ": 1.9212,
+      "height": 0.8193
+    },
+    {
+      "id": "studiofoto_plant",
+      "minX": 28.809,
+      "maxX": 29.1929,
+      "minZ": 9.2589,
+      "maxZ": 9.59,
+      "height": 0.8989
+    },
+    {
+      "id": "studiofoto_plant_2",
+      "minX": 20.7323,
+      "maxX": 21.3164,
+      "minZ": 9.198,
+      "maxZ": 9.6589,
+      "height": 1.0137
+    },
+    {
+      "id": "studiofoto_props",
+      "minX": 21.17,
+      "maxX": 21.4517,
+      "minZ": 5.8435,
+      "maxZ": 6.3365,
+      "height": 0.4494
+    },
+    {
+      "id": "studiofoto_rack",
+      "minX": 21.5521,
+      "maxX": 22.011,
+      "minZ": 9.222,
+      "maxZ": 9.628,
+      "height": 1.74
+    },
+    {
+      "id": "studiofoto_reflector",
+      "minX": 27.6272,
+      "maxX": 28.6329,
+      "minZ": 1.7797,
+      "maxZ": 2.8602,
+      "height": 1.8796
+    },
+    {
+      "id": "studiofoto_stool",
+      "minX": 28.4526,
+      "maxX": 28.8224,
+      "minZ": 4.8901,
+      "maxZ": 5.2599,
+      "height": 0.754
+    },
+    {
+      "id": "studiopodcast_chair_1",
+      "minX": 25.3388,
+      "maxX": 25.8216,
+      "minZ": -9.5193,
+      "maxZ": -9.0408,
+      "height": 0.8193
+    },
+    {
+      "id": "studiopodcast_chair_2",
+      "minX": 27.1034,
+      "maxX": 27.5863,
+      "minZ": -9.5193,
+      "maxZ": -9.0408,
+      "height": 0.8193
+    },
+    {
+      "id": "studiopodcast_plant",
+      "minX": 23.6323,
+      "maxX": 24.2164,
+      "minZ": -4.577,
+      "maxZ": -4.1161,
+      "height": 1.0137
+    },
+    {
+      "id": "studiopodcast_shelf",
+      "minX": 28.5733,
+      "maxX": 28.855,
+      "minZ": -4.7415,
+      "maxZ": -4.2485,
+      "height": 0.4494
+    },
+    {
+      "id": "studiopodcast_table",
+      "minX": 25.8535,
+      "maxX": 27.0715,
+      "minZ": -9.889,
+      "maxZ": -8.671,
+      "height": 1.0915
+    },
+    {
+      "id": "studiovideo_boxes",
+      "minX": 17.1847,
+      "maxX": 18.4246,
+      "minZ": -4.8816,
+      "maxZ": -4.026,
+      "height": 0.667
+    },
+    {
+      "id": "studiovideo_cabinet",
+      "minX": 22.518,
+      "maxX": 23.0623,
+      "minZ": -5.0534,
+      "maxZ": -4.5369,
+      "height": 0.7974
+    },
+    {
+      "id": "studiovideo_camera",
+      "minX": 19.8505,
+      "maxX": 20.126,
+      "minZ": -9.309,
+      "maxZ": -8.8654,
+      "height": 1.2978
+    },
+    {
+      "id": "studiovideo_cart",
+      "minX": 17.6175,
+      "maxX": 18.3425,
+      "minZ": -8.12,
+      "maxZ": -7.54,
+      "height": 1.2325
+    },
+    {
+      "id": "studiovideo_cases",
+      "minX": 22.0255,
+      "maxX": 22.62,
+      "minZ": -5.365,
+      "maxZ": -4.0238,
+      "height": 0.8482
+    },
+    {
+      "id": "studiovideo_director",
+      "minX": 18.0489,
+      "maxX": 18.4911,
+      "minZ": -6.8621,
+      "maxZ": -6.4634,
+      "height": 0.8483
+    },
+    {
+      "id": "studiovideo_light_1",
+      "minX": 17.7899,
+      "maxX": 18.4601,
+      "minZ": -11.2153,
+      "maxZ": -10.5347,
+      "height": 1.595
+    },
+    {
+      "id": "studiovideo_light_2",
+      "minX": 21.4149,
+      "maxX": 22.0851,
+      "minZ": -11.2153,
+      "maxZ": -10.5347,
+      "height": 1.595
+    },
+    {
+      "id": "studiovideo_light_3",
+      "minX": 19.6765,
+      "maxX": 20.1985,
+      "minZ": -6.8884,
+      "maxZ": -6.4516,
+      "height": 1.595
+    },
+    {
+      "id": "studiovideo_light_4",
+      "minX": 21.8654,
+      "maxX": 22.5046,
+      "minZ": -9.0352,
+      "maxZ": -8.3648,
+      "height": 1.595
+    },
+    {
+      "id": "studiovideo_plant",
+      "minX": 17.209,
+      "maxX": 17.5929,
+      "minZ": -13.3611,
+      "maxZ": -13.03,
+      "height": 0.8989
+    },
+    {
+      "id": "studiovideo_plant_2",
+      "minX": 22.3273,
+      "maxX": 22.9114,
+      "minZ": -13.422,
+      "maxZ": -12.9611,
+      "height": 1.0137
+    },
+    {
+      "id": "tree_1",
+      "minX": -1.5663,
+      "maxX": -0.1832,
+      "minZ": 13.2291,
+      "maxZ": 14.6062,
+      "height": 2.9059
+    },
+    {
+      "id": "tree_10",
+      "minX": 42.5683,
+      "maxX": 44.4232,
+      "minZ": -16.1506,
+      "maxZ": -14.293,
+      "height": 2.9059
+    },
+    {
+      "id": "tree_11",
+      "minX": 24.9949,
+      "maxX": 27.2037,
+      "minZ": -17.7751,
+      "maxZ": -15.5617,
+      "height": 3.6324
+    },
+    {
+      "id": "tree_12",
+      "minX": 13.1468,
+      "maxX": 15.8636,
+      "minZ": -17.3001,
+      "maxZ": -14.588,
+      "height": 4.3589
+    },
+    {
+      "id": "tree_13",
+      "minX": 4.8935,
+      "maxX": 6.7171,
+      "minZ": -17.7301,
+      "maxZ": -15.9095,
+      "height": 2.9059
+    },
+    {
+      "id": "tree_14",
+      "minX": -3.9906,
+      "maxX": -1.8001,
+      "minZ": -17.0522,
+      "maxZ": -14.8571,
+      "height": 3.6324
+    },
+    {
+      "id": "tree_15",
+      "minX": -12.9992,
+      "maxX": -10.2013,
+      "minZ": -18.2287,
+      "maxZ": -15.4271,
+      "height": 4.3589
+    },
+    {
+      "id": "tree_16",
+      "minX": -21.1502,
+      "maxX": -19.4578,
+      "minZ": -16.7976,
+      "maxZ": -15.1094,
+      "height": 2.9059
+    },
+    {
+      "id": "tree_17",
+      "minX": -28.7458,
+      "maxX": -26.3674,
+      "minZ": -15.6873,
+      "maxZ": -13.3113,
+      "height": 3.6324
+    },
+    {
+      "id": "tree_18",
+      "minX": -29.4916,
+      "maxX": -27.068,
+      "minZ": -7.009,
+      "maxZ": -4.5783,
+      "height": 4.3589
+    },
+    {
+      "id": "tree_19",
+      "minX": -28.5126,
+      "maxX": -26.5856,
+      "minZ": 1.941,
+      "maxZ": 3.8694,
+      "height": 2.9059
+    },
+    {
+      "id": "tree_2",
+      "minX": 7.4748,
+      "maxX": 9.9129,
+      "minZ": 11.8332,
+      "maxZ": 14.2716,
+      "height": 3.6324
+    },
+    {
+      "id": "tree_20",
+      "minX": -29.9574,
+      "maxX": -28.0316,
+      "minZ": 12.094,
+      "maxZ": 14.0132,
+      "height": 3.6324
+    },
+    {
+      "id": "tree_21",
+      "minX": -29.7258,
+      "maxX": -26.8088,
+      "minZ": 21.7401,
+      "maxZ": 24.6561,
+      "height": 4.3589
+    },
+    {
+      "id": "tree_22",
+      "minX": 0.0038,
+      "maxX": 1.4514,
+      "minZ": 21.7437,
+      "maxZ": 23.197,
+      "height": 2.9059
+    },
+    {
+      "id": "tree_23",
+      "minX": 8.2033,
+      "maxX": 10.6426,
+      "minZ": 19.074,
+      "maxZ": 21.5134,
+      "height": 3.6324
+    },
+    {
+      "id": "tree_24",
+      "minX": 16.3376,
+      "maxX": 18.448,
+      "minZ": 18.5209,
+      "maxZ": 20.6224,
+      "height": 4.3589
+    },
+    {
+      "id": "tree_25",
+      "minX": 25.1207,
+      "maxX": 27.0695,
+      "minZ": 17.8773,
+      "maxZ": 19.8266,
+      "height": 2.9059
+    },
+    {
+      "id": "tree_3",
+      "minX": 12.6693,
+      "maxX": 14.8747,
+      "minZ": 14.1255,
+      "maxZ": 16.3392,
+      "height": 4.3589
+    },
+    {
+      "id": "tree_4",
+      "minX": 17.8815,
+      "maxX": 19.823,
+      "minZ": 12.0845,
+      "maxZ": 14.0251,
+      "height": 2.9059
+    },
+    {
+      "id": "tree_5",
+      "minX": 22.9555,
+      "maxX": 24.9071,
+      "minZ": 13.8194,
+      "maxZ": 15.7647,
+      "height": 3.6324
+    },
+    {
+      "id": "tree_6",
+      "minX": 26.8409,
+      "maxX": 29.723,
+      "minZ": 11.314,
+      "maxZ": 14.1983,
+      "height": 4.3589
+    },
+    {
+      "id": "tree_7",
+      "minX": 44.134,
+      "maxX": 45.7686,
+      "minZ": 6.4253,
+      "maxZ": 8.0645,
+      "height": 2.9059
+    },
+    {
+      "id": "tree_8",
+      "minX": 43.7621,
+      "maxX": 46.1307,
+      "minZ": -1.1885,
+      "maxZ": 1.1774,
+      "height": 3.6324
+    },
+    {
+      "id": "tree_9",
+      "minX": 43.6604,
+      "maxX": 46.224,
+      "minZ": -8.5301,
+      "maxZ": -5.9726,
+      "height": 4.3589
+    },
+    {
+      "id": "wall_001",
+      "minX": -24.8747,
+      "maxX": 16.8997,
+      "minZ": -14.2318,
+      "maxZ": -13.7243,
+      "height": 3.1465
+    },
+    {
+      "id": "wall_002",
+      "minX": 16.4502,
+      "maxX": 29.9498,
+      "minZ": -14.2318,
+      "maxZ": -13.7243,
+      "height": 3.1465
+    },
+    {
+      "id": "wall_003",
+      "minX": -24.9618,
+      "maxX": -24.4543,
+      "minZ": -14.1448,
+      "maxZ": 0.2247,
+      "height": 3.1465
+    },
+    {
+      "id": "wall_004",
+      "minX": -24.9618,
+      "maxX": -24.4543,
+      "minZ": -0.2247,
+      "maxZ": 10.3748,
+      "height": 3.1465
+    },
+    {
+      "id": "wall_005",
+      "minX": 29.5873,
+      "maxX": 29.8627,
+      "minZ": -14.0288,
+      "maxZ": -3.3713,
+      "height": 2.929
+    },
+    {
+      "id": "wall_006",
+      "minX": 29.5873,
+      "maxX": 29.8627,
+      "minZ": -0.7975,
+      "maxZ": 0.1088,
+      "height": 2.929
+    },
+    {
+      "id": "wall_007",
+      "minX": 29.5873,
+      "maxX": 29.8627,
+      "minZ": -3.5887,
+      "maxZ": -2.6825,
+      "height": 2.929
+    },
+    {
+      "id": "wall_009",
+      "minX": 29.5873,
+      "maxX": 29.8627,
+      "minZ": -0.1088,
+      "maxZ": 10.2587,
+      "height": 2.929
+    },
+    {
+      "id": "wall_010",
+      "minX": 29.5002,
+      "maxX": 41.5498,
+      "minZ": -14.2318,
+      "maxZ": -13.7243,
+      "height": 3.1465
+    },
+    {
+      "id": "wall_011",
+      "minX": 41.1293,
+      "maxX": 41.6368,
+      "minZ": -14.1448,
+      "maxZ": 10.3748,
+      "height": 3.1465
+    },
+    {
+      "id": "wall_012",
+      "minX": 29.6162,
+      "maxX": 30.0875,
+      "minZ": -0.1377,
+      "maxZ": 0.1377,
+      "height": 2.929
+    },
+    {
+      "id": "wall_013",
+      "minX": 31.9725,
+      "maxX": 41.4338,
+      "minZ": -0.1377,
+      "maxZ": 0.1377,
+      "height": 2.929
+    },
+    {
+      "id": "wall_015",
+      "minX": 29.6162,
+      "maxX": 41.4338,
+      "minZ": 9.9833,
+      "maxZ": 10.3167,
+      "height": 0.725
+    },
+    {
+      "id": "wall_016",
+      "minX": -11.0127,
+      "maxX": -10.7373,
+      "minZ": -14.0288,
+      "maxZ": -3.3713,
+      "height": 2.929
+    },
+    {
+      "id": "wall_017",
+      "minX": 6.3873,
+      "maxX": 6.6627,
+      "minZ": -14.0288,
+      "maxZ": -3.3713,
+      "height": 2.929
+    },
+    {
+      "id": "wall_018",
+      "minX": 16.5373,
+      "maxX": 16.8128,
+      "minZ": -14.0288,
+      "maxZ": -3.3713,
+      "height": 2.929
+    },
+    {
+      "id": "wall_019",
+      "minX": 23.0623,
+      "maxX": 23.3377,
+      "minZ": -14.0288,
+      "maxZ": -3.3713,
+      "height": 2.929
+    },
+    {
+      "id": "wall_020",
+      "minX": -24.7907,
+      "maxX": -13.3806,
+      "minZ": -3.5888,
+      "maxZ": -3.3713,
+      "height": 2.9
+    },
+    {
+      "id": "wall_021",
+      "minX": -11.5594,
+      "maxX": -10.7344,
+      "minZ": -3.5888,
+      "maxZ": -3.3713,
+      "height": 2.9
+    },
+    {
+      "id": "wall_022",
+      "minX": -11.0156,
+      "maxX": -10.1906,
+      "minZ": -3.5888,
+      "maxZ": -3.3713,
+      "height": 2.9
+    },
+    {
+      "id": "wall_023",
+      "minX": -8.3694,
+      "maxX": 6.6656,
+      "minZ": -3.5888,
+      "maxZ": -3.3713,
+      "height": 2.9
+    },
+    {
+      "id": "wall_024",
+      "minX": 6.3844,
+      "maxX": 7.2094,
+      "minZ": -3.5888,
+      "maxZ": -3.3713,
+      "height": 2.9
+    },
+    {
+      "id": "wall_025",
+      "minX": 9.0306,
+      "maxX": 16.8157,
+      "minZ": -3.5888,
+      "maxZ": -3.3713,
+      "height": 2.9
+    },
+    {
+      "id": "wall_026",
+      "minX": 16.5663,
+      "maxX": 18.995,
+      "minZ": -3.6178,
+      "maxZ": -3.3423,
+      "height": 2.929
+    },
+    {
+      "id": "wall_027",
+      "minX": 20.88,
+      "maxX": 23.3088,
+      "minZ": -3.6178,
+      "maxZ": -3.3423,
+      "height": 2.929
+    },
+    {
+      "id": "wall_029",
+      "minX": 23.0913,
+      "maxX": 25.52,
+      "minZ": -3.6178,
+      "maxZ": -3.3423,
+      "height": 2.929
+    },
+    {
+      "id": "wall_030",
+      "minX": 27.405,
+      "maxX": 29.8337,
+      "minZ": -3.6178,
+      "maxZ": -3.3423,
+      "height": 2.929
+    },
+    {
+      "id": "wall_032",
+      "minX": -24.7907,
+      "maxX": -15.7006,
+      "minZ": -0.1088,
+      "maxZ": 0.1088,
+      "height": 2.9
+    },
+    {
+      "id": "wall_033",
+      "minX": -13.8794,
+      "maxX": -12.9094,
+      "minZ": -0.1088,
+      "maxZ": 0.1088,
+      "height": 2.9
+    },
+    {
+      "id": "wall_034",
+      "minX": -13.1907,
+      "maxX": -5.5506,
+      "minZ": -0.1088,
+      "maxZ": 0.1088,
+      "height": 2.9
+    },
+    {
+      "id": "wall_035",
+      "minX": -3.7294,
+      "maxX": -2.7594,
+      "minZ": -0.1088,
+      "maxZ": 0.1088,
+      "height": 2.9
+    },
+    {
+      "id": "wall_036",
+      "minX": 5.6593,
+      "maxX": 12.1394,
+      "minZ": -0.1088,
+      "maxZ": 0.1088,
+      "height": 2.9
+    },
+    {
+      "id": "wall_037",
+      "minX": 13.9606,
+      "maxX": 20.4407,
+      "minZ": -0.1088,
+      "maxZ": 0.1088,
+      "height": 2.9
+    },
+    {
+      "id": "wall_038",
+      "minX": 20.1913,
+      "maxX": 24.07,
+      "minZ": -0.1377,
+      "maxZ": 0.1377,
+      "height": 2.929
+    },
+    {
+      "id": "wall_039",
+      "minX": 25.955,
+      "maxX": 29.8337,
+      "minZ": -0.1377,
+      "maxZ": 0.1377,
+      "height": 2.929
+    },
+    {
+      "id": "wall_041",
+      "minX": -13.1878,
+      "maxX": -12.9122,
+      "minZ": 2.6825,
+      "maxZ": 10.2587,
+      "height": 2.929
+    },
+    {
+      "id": "wall_042",
+      "minX": -13.1878,
+      "maxX": -12.9122,
+      "minZ": -0.1088,
+      "maxZ": 0.7975,
+      "height": 2.929
+    },
+    {
+      "id": "wall_044",
+      "minX": -3.0668,
+      "maxX": -2.7333,
+      "minZ": 6.7425,
+      "maxZ": 10.2588,
+      "height": 0.725
+    },
+    {
+      "id": "wall_045",
+      "minX": -3.0668,
+      "maxX": -2.7333,
+      "minZ": -0.1087,
+      "maxZ": 4.8575,
+      "height": 0.725
+    },
+    {
+      "id": "wall_046",
+      "minX": 5.6623,
+      "maxX": 5.9377,
+      "minZ": 6.7425,
+      "maxZ": 10.2588,
+      "height": 2.929
+    },
+    {
+      "id": "wall_047",
+      "minX": 5.6623,
+      "maxX": 5.9377,
+      "minZ": -0.1087,
+      "maxZ": 4.8575,
+      "height": 2.929
+    },
+    {
+      "id": "wall_049",
+      "minX": 20.1623,
+      "maxX": 20.4378,
+      "minZ": -0.1088,
+      "maxZ": 10.2587,
+      "height": 2.929
+    },
+    {
+      "id": "wall_050",
+      "minX": -24.7588,
+      "maxX": -16.8925,
+      "minZ": 9.9833,
+      "maxZ": 10.3167,
+      "height": 0.725
+    },
+    {
+      "id": "wall_051",
+      "minX": -15.0075,
+      "maxX": -12.9413,
+      "minZ": 9.9833,
+      "maxZ": 10.3167,
+      "height": 0.725
+    },
+    {
+      "id": "wall_052",
+      "minX": -13.1588,
+      "maxX": -8.9175,
+      "minZ": 9.9833,
+      "maxZ": 10.3167,
+      "height": 0.725
+    },
+    {
+      "id": "wall_053",
+      "minX": -7.0325,
+      "maxX": -2.7913,
+      "minZ": 9.9833,
+      "maxZ": 10.3167,
+      "height": 0.725
+    },
+    {
+      "id": "wall_054",
+      "minX": -3.0088,
+      "maxX": 0.5075,
+      "minZ": 9.9833,
+      "maxZ": 10.3167,
+      "height": 0.725
+    },
+    {
+      "id": "wall_055",
+      "minX": 2.3925,
+      "maxX": 5.9088,
+      "minZ": 9.9833,
+      "maxZ": 10.3167,
+      "height": 0.725
+    },
+    {
+      "id": "wall_056",
+      "minX": 5.6913,
+      "maxX": 20.4088,
+      "minZ": 9.9833,
+      "maxZ": 10.3167,
+      "height": 0.725
+    },
+    {
+      "id": "wall_057",
+      "minX": 20.1913,
+      "maxX": 29.8338,
+      "minZ": 9.9833,
+      "maxZ": 10.3167,
+      "height": 0.725
+    }
+  ],
+  "slots": [
+    {
+      "id": "SLOT_aiteam_desk_1",
+      "room": "aiteam",
+      "kind": "desk",
+      "index": 1,
+      "pose": "typing",
+      "position": [
+        32.5888,
+        0,
+        -6.96
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        32.5888,
+        0,
+        -5.9015
+      ]
+    },
+    {
+      "id": "SLOT_aiteam_desk_2",
+      "room": "aiteam",
+      "kind": "desk",
+      "index": 2,
+      "pose": "typing",
+      "position": [
+        34.5463,
+        0,
+        -6.96
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        34.5463,
+        0,
+        -5.9015
+      ]
+    },
+    {
+      "id": "SLOT_aiteam_desk_3",
+      "room": "aiteam",
+      "kind": "desk",
+      "index": 3,
+      "pose": "typing",
+      "position": [
+        36.5037,
+        0,
+        -6.96
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        36.5037,
+        0,
+        -5.9015
+      ]
+    },
+    {
+      "id": "SLOT_aiteam_desk_4",
+      "room": "aiteam",
+      "kind": "desk",
+      "index": 4,
+      "pose": "typing",
+      "position": [
+        38.4613,
+        0,
+        -6.96
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        38.4613,
+        0,
+        -5.9015
+      ]
+    },
+    {
+      "id": "SLOT_aiteam_desk_5",
+      "room": "aiteam",
+      "kind": "desk",
+      "index": 5,
+      "pose": "typing",
+      "position": [
+        38.4613,
+        0,
+        -9.28
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        38.4613,
+        0,
+        -10.3385
+      ]
+    },
+    {
+      "id": "SLOT_aiteam_desk_6",
+      "room": "aiteam",
+      "kind": "desk",
+      "index": 6,
+      "pose": "typing",
+      "position": [
+        36.5037,
+        0,
+        -9.28
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        36.5037,
+        0,
+        -10.3385
+      ]
+    },
+    {
+      "id": "SLOT_aiteam_desk_7",
+      "room": "aiteam",
+      "kind": "desk",
+      "index": 7,
+      "pose": "typing",
+      "position": [
+        34.5463,
+        0,
+        -9.28
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        34.5463,
+        0,
+        -10.3385
+      ]
+    },
+    {
+      "id": "SLOT_aiteam_desk_8",
+      "room": "aiteam",
+      "kind": "desk",
+      "index": 8,
+      "pose": "typing",
+      "position": [
+        32.5888,
+        0,
+        -9.28
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        32.5888,
+        0,
+        -10.3385
+      ]
+    },
+    {
+      "id": "SLOT_aiteam_robot_1",
+      "room": "aiteam",
+      "kind": "robot",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        39.005,
+        0,
+        -3.335
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "SLOT_aiteam_sit_1",
+      "room": "aiteam",
+      "kind": "sit",
+      "index": 1,
+      "pose": "sit",
+      "position": [
+        33.7125,
+        0,
+        -1.015
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        32.625,
+        0,
+        -1.0875
+      ]
+    },
+    {
+      "id": "SLOT_aiteam_sit_2",
+      "room": "aiteam",
+      "kind": "sit",
+      "index": 2,
+      "pose": "sit",
+      "position": [
+        34.2925,
+        0,
+        -1.015
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        35.235,
+        0,
+        -1.0875
+      ]
+    },
+    {
+      "id": "SLOT_aiteam_stand_1",
+      "room": "aiteam",
+      "kind": "stand",
+      "index": 1,
+      "pose": "talk",
+      "position": [
+        34.945,
+        0,
+        -12.905
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_aiteam_stand_2",
+      "room": "aiteam",
+      "kind": "stand",
+      "index": 2,
+      "pose": "idle",
+      "position": [
+        36.105,
+        0,
+        -12.905
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_corridor_stand_1",
+      "room": "corridor",
+      "kind": "stand",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        0.725,
+        0,
+        -1.45
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708
+    },
+    {
+      "id": "SLOT_gameroom_arcade_1",
+      "room": "gameroom",
+      "kind": "arcade",
+      "index": 1,
+      "pose": "arcade",
+      "position": [
+        18.7847,
+        0,
+        1.305
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708
+    },
+    {
+      "id": "SLOT_gameroom_arcade_2",
+      "room": "gameroom",
+      "kind": "arcade",
+      "index": 2,
+      "pose": "arcade",
+      "position": [
+        18.7847,
+        0,
+        2.465
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708
+    },
+    {
+      "id": "SLOT_gameroom_arcade_3",
+      "room": "gameroom",
+      "kind": "arcade",
+      "index": 3,
+      "pose": "arcade",
+      "position": [
+        18.7847,
+        0,
+        3.625
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708
+    },
+    {
+      "id": "SLOT_gameroom_arcade_4",
+      "room": "gameroom",
+      "kind": "arcade",
+      "index": 4,
+      "pose": "arcade",
+      "position": [
+        18.7847,
+        0,
+        4.785
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708
+    },
+    {
+      "id": "SLOT_gameroom_billiard_1",
+      "room": "gameroom",
+      "kind": "billiard",
+      "index": 1,
+      "pose": "billiard",
+      "position": [
+        8.0475,
+        0,
+        5.22
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708
+    },
+    {
+      "id": "SLOT_gameroom_billiard_2",
+      "room": "gameroom",
+      "kind": "billiard",
+      "index": 2,
+      "pose": "billiard",
+      "position": [
+        12.2525,
+        0,
+        5.22
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708
+    },
+    {
+      "id": "SLOT_gameroom_foos_1",
+      "room": "gameroom",
+      "kind": "foos",
+      "index": 1,
+      "pose": "foosball",
+      "position": [
+        14.79,
+        0,
+        3.915
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_gameroom_foos_2",
+      "room": "gameroom",
+      "kind": "foos",
+      "index": 2,
+      "pose": "foosball",
+      "position": [
+        14.79,
+        0,
+        1.595
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "SLOT_gameroom_hockey_1",
+      "room": "gameroom",
+      "kind": "hockey",
+      "index": 1,
+      "pose": "airhockey",
+      "position": [
+        13.1225,
+        0,
+        6.38
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708
+    },
+    {
+      "id": "SLOT_gameroom_hockey_2",
+      "room": "gameroom",
+      "kind": "hockey",
+      "index": 2,
+      "pose": "airhockey",
+      "position": [
+        15.8775,
+        0,
+        6.38
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708
+    },
+    {
+      "id": "SLOT_gameroom_pong_1",
+      "room": "gameroom",
+      "kind": "pong",
+      "index": 1,
+      "pose": "pingpong",
+      "position": [
+        8.9175,
+        0,
+        8.7
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708
+    },
+    {
+      "id": "SLOT_gameroom_pong_2",
+      "room": "gameroom",
+      "kind": "pong",
+      "index": 2,
+      "pose": "pingpong",
+      "position": [
+        12.2525,
+        0,
+        8.7
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708
+    },
+    {
+      "id": "SLOT_gameroom_sit_1",
+      "room": "gameroom",
+      "kind": "sit",
+      "index": 1,
+      "pose": "beanbag",
+      "position": [
+        17.255,
+        0,
+        7.6125
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        17.255,
+        0,
+        6.67
+      ]
+    },
+    {
+      "id": "SLOT_gameroom_sit_2",
+      "room": "gameroom",
+      "kind": "sit",
+      "index": 2,
+      "pose": "beanbag",
+      "position": [
+        18.705,
+        0,
+        7.6125
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        18.705,
+        0,
+        6.67
+      ]
+    },
+    {
+      "id": "SLOT_joyce_desk_1",
+      "room": "joyce",
+      "kind": "desk",
+      "index": 1,
+      "pose": "typing",
+      "position": [
+        -20.7712,
+        0,
+        -7.83
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        -20.7712,
+        0,
+        -6.7715
+      ]
+    },
+    {
+      "id": "SLOT_joyce_desk_2",
+      "room": "joyce",
+      "kind": "desk",
+      "index": 2,
+      "pose": "typing",
+      "position": [
+        -18.8138,
+        0,
+        -7.83
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        -18.8138,
+        0,
+        -6.7715
+      ]
+    },
+    {
+      "id": "SLOT_joyce_desk_3",
+      "room": "joyce",
+      "kind": "desk",
+      "index": 3,
+      "pose": "typing",
+      "position": [
+        -16.8563,
+        0,
+        -7.83
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        -16.8563,
+        0,
+        -6.7715
+      ]
+    },
+    {
+      "id": "SLOT_joyce_desk_4",
+      "room": "joyce",
+      "kind": "desk",
+      "index": 4,
+      "pose": "typing",
+      "position": [
+        -14.8988,
+        0,
+        -7.83
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        -14.8988,
+        0,
+        -6.7715
+      ]
+    },
+    {
+      "id": "SLOT_joyce_desk_5",
+      "room": "joyce",
+      "kind": "desk",
+      "index": 5,
+      "pose": "typing",
+      "position": [
+        -14.8988,
+        0,
+        -10.15
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -14.8988,
+        0,
+        -11.2085
+      ]
+    },
+    {
+      "id": "SLOT_joyce_desk_6",
+      "room": "joyce",
+      "kind": "desk",
+      "index": 6,
+      "pose": "typing",
+      "position": [
+        -16.8563,
+        0,
+        -10.15
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -16.8563,
+        0,
+        -11.2085
+      ]
+    },
+    {
+      "id": "SLOT_joyce_desk_7",
+      "room": "joyce",
+      "kind": "desk",
+      "index": 7,
+      "pose": "typing",
+      "position": [
+        -18.8138,
+        0,
+        -10.15
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -18.8138,
+        0,
+        -11.2085
+      ]
+    },
+    {
+      "id": "SLOT_joyce_desk_8",
+      "room": "joyce",
+      "kind": "desk",
+      "index": 8,
+      "pose": "typing",
+      "position": [
+        -20.7712,
+        0,
+        -10.15
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -20.7712,
+        0,
+        -11.2085
+      ]
+    },
+    {
+      "id": "SLOT_joyce_stand_1",
+      "room": "joyce",
+      "kind": "stand",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        -16.965,
+        0,
+        -12.9775
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_joyce_stand_2",
+      "room": "joyce",
+      "kind": "stand",
+      "index": 2,
+      "pose": "idle",
+      "position": [
+        -15.805,
+        0,
+        -12.9775
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_kitchen_barista_1",
+      "room": "kitchen",
+      "kind": "barista",
+      "index": 1,
+      "pose": "coffee",
+      "position": [
+        -18.9225,
+        0,
+        1.16
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -18.9225,
+        0,
+        0.7975
+      ]
+    },
+    {
+      "id": "SLOT_kitchen_cook_1",
+      "room": "kitchen",
+      "kind": "cook",
+      "index": 1,
+      "pose": "cook",
+      "position": [
+        -23.171,
+        0,
+        2.842
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        -22.736,
+        0,
+        2.842
+      ]
+    },
+    {
+      "id": "SLOT_kitchen_cook_2",
+      "room": "kitchen",
+      "kind": "cook",
+      "index": 2,
+      "pose": "cook",
+      "position": [
+        -23.171,
+        0,
+        1.856
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        -22.736,
+        0,
+        1.856
+      ]
+    },
+    {
+      "id": "SLOT_kitchen_drink_1",
+      "room": "kitchen",
+      "kind": "drink",
+      "index": 1,
+      "pose": "drink",
+      "position": [
+        -19.14,
+        0,
+        3.335
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_kitchen_drink_2",
+      "room": "kitchen",
+      "kind": "drink",
+      "index": 2,
+      "pose": "drink",
+      "position": [
+        -18.27,
+        0,
+        3.335
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_kitchen_drink_3",
+      "room": "kitchen",
+      "kind": "drink",
+      "index": 3,
+      "pose": "drink",
+      "position": [
+        -17.4,
+        0,
+        3.335
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_kitchen_eat_1",
+      "room": "kitchen",
+      "kind": "eat",
+      "index": 1,
+      "pose": "eat",
+      "position": [
+        -18.0525,
+        0,
+        7.25
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        -17.1825,
+        0,
+        7.25
+      ]
+    },
+    {
+      "id": "SLOT_kitchen_eat_2",
+      "room": "kitchen",
+      "kind": "eat",
+      "index": 2,
+      "pose": "eat",
+      "position": [
+        -18.85,
+        0,
+        6.4525
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -18.85,
+        0,
+        5.5825
+      ]
+    },
+    {
+      "id": "SLOT_kitchen_eat_3",
+      "room": "kitchen",
+      "kind": "eat",
+      "index": 3,
+      "pose": "eat",
+      "position": [
+        -19.6475,
+        0,
+        7.25
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708,
+      "approach": [
+        -20.5175,
+        0,
+        7.25
+      ]
+    },
+    {
+      "id": "SLOT_kitchen_eat_4",
+      "room": "kitchen",
+      "kind": "eat",
+      "index": 4,
+      "pose": "eat",
+      "position": [
+        -18.85,
+        0,
+        8.0475
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        -18.85,
+        0,
+        8.9175
+      ]
+    },
+    {
+      "id": "SLOT_lobby_reception_1",
+      "room": "lobby",
+      "kind": "reception",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        1.45,
+        0,
+        2.755
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        1.45,
+        0,
+        1.5225
+      ]
+    },
+    {
+      "id": "SLOT_lobby_spawn_1",
+      "room": "lobby",
+      "kind": "spawn",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        1.45,
+        0,
+        8.7
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_lounge_chat_1",
+      "room": "lounge",
+      "kind": "chat",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        -6.09,
+        0,
+        1.885
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708
+    },
+    {
+      "id": "SLOT_lounge_chat_2",
+      "room": "lounge",
+      "kind": "chat",
+      "index": 2,
+      "pose": "idle",
+      "position": [
+        -5.22,
+        0,
+        1.885
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708
+    },
+    {
+      "id": "SLOT_lounge_sit_1",
+      "room": "lounge",
+      "kind": "sit",
+      "index": 1,
+      "pose": "sit",
+      "position": [
+        -7.395,
+        0,
+        4.7415
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        -8.3375,
+        0,
+        4.7415
+      ]
+    },
+    {
+      "id": "SLOT_lounge_sit_2",
+      "room": "lounge",
+      "kind": "sit",
+      "index": 2,
+      "pose": "sit",
+      "position": [
+        -7.395,
+        0,
+        4.1035
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        -8.3375,
+        0,
+        4.1035
+      ]
+    },
+    {
+      "id": "SLOT_lounge_sit_3",
+      "room": "lounge",
+      "kind": "sit",
+      "index": 3,
+      "pose": "sit",
+      "position": [
+        -7.395,
+        0,
+        6.3365
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        -8.3375,
+        0,
+        6.3365
+      ]
+    },
+    {
+      "id": "SLOT_lounge_sit_4",
+      "room": "lounge",
+      "kind": "sit",
+      "index": 4,
+      "pose": "sit",
+      "position": [
+        -7.395,
+        0,
+        5.6985
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        -8.3375,
+        0,
+        5.6985
+      ]
+    },
+    {
+      "id": "SLOT_lounge_sit_5",
+      "room": "lounge",
+      "kind": "sit",
+      "index": 5,
+      "pose": "sit",
+      "position": [
+        -9.425,
+        0,
+        3.045
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -9.425,
+        0,
+        3.9875
+      ]
+    },
+    {
+      "id": "SLOT_lounge_sit_6",
+      "room": "lounge",
+      "kind": "sit",
+      "index": 6,
+      "pose": "sit",
+      "position": [
+        -9.425,
+        0,
+        7.395
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        -9.425,
+        0,
+        6.4525
+      ]
+    },
+    {
+      "id": "SLOT_luffy_desk_1",
+      "room": "luffy",
+      "kind": "desk",
+      "index": 1,
+      "pose": "typing",
+      "position": [
+        -6.2712,
+        0,
+        -7.83
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        -6.2712,
+        0,
+        -6.7715
+      ]
+    },
+    {
+      "id": "SLOT_luffy_desk_10",
+      "room": "luffy",
+      "kind": "desk",
+      "index": 10,
+      "pose": "typing",
+      "position": [
+        -6.2712,
+        0,
+        -10.15
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -6.2712,
+        0,
+        -11.2085
+      ]
+    },
+    {
+      "id": "SLOT_luffy_desk_2",
+      "room": "luffy",
+      "kind": "desk",
+      "index": 2,
+      "pose": "typing",
+      "position": [
+        -4.3137,
+        0,
+        -7.83
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        -4.3137,
+        0,
+        -6.7715
+      ]
+    },
+    {
+      "id": "SLOT_luffy_desk_3",
+      "room": "luffy",
+      "kind": "desk",
+      "index": 3,
+      "pose": "typing",
+      "position": [
+        -2.3563,
+        0,
+        -7.83
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        -2.3563,
+        0,
+        -6.7715
+      ]
+    },
+    {
+      "id": "SLOT_luffy_desk_4",
+      "room": "luffy",
+      "kind": "desk",
+      "index": 4,
+      "pose": "typing",
+      "position": [
+        -0.3988,
+        0,
+        -7.83
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        -0.3988,
+        0,
+        -6.7715
+      ]
+    },
+    {
+      "id": "SLOT_luffy_desk_5",
+      "room": "luffy",
+      "kind": "desk",
+      "index": 5,
+      "pose": "typing",
+      "position": [
+        1.5588,
+        0,
+        -7.83
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        1.5588,
+        0,
+        -6.7715
+      ]
+    },
+    {
+      "id": "SLOT_luffy_desk_6",
+      "room": "luffy",
+      "kind": "desk",
+      "index": 6,
+      "pose": "typing",
+      "position": [
+        1.5588,
+        0,
+        -10.15
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        1.5588,
+        0,
+        -11.2085
+      ]
+    },
+    {
+      "id": "SLOT_luffy_desk_7",
+      "room": "luffy",
+      "kind": "desk",
+      "index": 7,
+      "pose": "typing",
+      "position": [
+        -0.3988,
+        0,
+        -10.15
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -0.3988,
+        0,
+        -11.2085
+      ]
+    },
+    {
+      "id": "SLOT_luffy_desk_8",
+      "room": "luffy",
+      "kind": "desk",
+      "index": 8,
+      "pose": "typing",
+      "position": [
+        -2.3563,
+        0,
+        -10.15
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -2.3563,
+        0,
+        -11.2085
+      ]
+    },
+    {
+      "id": "SLOT_luffy_desk_9",
+      "room": "luffy",
+      "kind": "desk",
+      "index": 9,
+      "pose": "typing",
+      "position": [
+        -4.3137,
+        0,
+        -10.15
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -4.3137,
+        0,
+        -11.2085
+      ]
+    },
+    {
+      "id": "SLOT_luffy_stand_1",
+      "room": "luffy",
+      "kind": "stand",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        -5.51,
+        0,
+        -12.9775
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_luffy_stand_2",
+      "room": "luffy",
+      "kind": "stand",
+      "index": 2,
+      "pose": "idle",
+      "position": [
+        -4.35,
+        0,
+        -12.9775
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_meeting_talk_1",
+      "room": "meeting",
+      "kind": "talk",
+      "index": 1,
+      "pose": "sit_talk",
+      "position": [
+        10.0775,
+        0,
+        -7.656
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        10.0775,
+        0,
+        -6.815
+      ]
+    },
+    {
+      "id": "SLOT_meeting_talk_10",
+      "room": "meeting",
+      "kind": "talk",
+      "index": 10,
+      "pose": "sit_talk",
+      "position": [
+        14.3695,
+        0,
+        -8.7
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        15.1525,
+        0,
+        -8.7
+      ]
+    },
+    {
+      "id": "SLOT_meeting_talk_2",
+      "room": "meeting",
+      "kind": "talk",
+      "index": 2,
+      "pose": "sit_talk",
+      "position": [
+        11.0925,
+        0,
+        -7.656
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        11.0925,
+        0,
+        -6.815
+      ]
+    },
+    {
+      "id": "SLOT_meeting_talk_3",
+      "room": "meeting",
+      "kind": "talk",
+      "index": 3,
+      "pose": "sit_talk",
+      "position": [
+        12.1075,
+        0,
+        -7.656
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        12.1075,
+        0,
+        -6.815
+      ]
+    },
+    {
+      "id": "SLOT_meeting_talk_4",
+      "room": "meeting",
+      "kind": "talk",
+      "index": 4,
+      "pose": "sit_talk",
+      "position": [
+        13.1225,
+        0,
+        -7.656
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        13.1225,
+        0,
+        -6.815
+      ]
+    },
+    {
+      "id": "SLOT_meeting_talk_5",
+      "room": "meeting",
+      "kind": "talk",
+      "index": 5,
+      "pose": "sit_talk",
+      "position": [
+        10.0775,
+        0,
+        -9.744
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        10.0775,
+        0,
+        -10.585
+      ]
+    },
+    {
+      "id": "SLOT_meeting_talk_6",
+      "room": "meeting",
+      "kind": "talk",
+      "index": 6,
+      "pose": "sit_talk",
+      "position": [
+        11.0925,
+        0,
+        -9.744
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        11.0925,
+        0,
+        -10.585
+      ]
+    },
+    {
+      "id": "SLOT_meeting_talk_7",
+      "room": "meeting",
+      "kind": "talk",
+      "index": 7,
+      "pose": "sit_talk",
+      "position": [
+        12.1075,
+        0,
+        -9.744
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        12.1075,
+        0,
+        -10.585
+      ]
+    },
+    {
+      "id": "SLOT_meeting_talk_8",
+      "room": "meeting",
+      "kind": "talk",
+      "index": 8,
+      "pose": "sit_talk",
+      "position": [
+        13.1225,
+        0,
+        -9.744
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        13.1225,
+        0,
+        -10.585
+      ]
+    },
+    {
+      "id": "SLOT_meeting_talk_9",
+      "room": "meeting",
+      "kind": "talk",
+      "index": 9,
+      "pose": "sit_talk",
+      "position": [
+        8.8305,
+        0,
+        -8.7
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708,
+      "approach": [
+        8.0475,
+        0,
+        -8.7
+      ]
+    },
+    {
+      "id": "SLOT_pool_bar_1",
+      "room": "pool",
+      "kind": "bar",
+      "index": 1,
+      "pose": "drink",
+      "position": [
+        -16.095,
+        0,
+        23.49
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "SLOT_pool_bar_2",
+      "room": "pool",
+      "kind": "bar",
+      "index": 2,
+      "pose": "drink",
+      "position": [
+        -15.37,
+        0,
+        23.49
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "SLOT_pool_bar_3",
+      "room": "pool",
+      "kind": "bar",
+      "index": 3,
+      "pose": "drink",
+      "position": [
+        -14.645,
+        0,
+        23.49
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "SLOT_pool_lie_1",
+      "room": "pool",
+      "kind": "lie",
+      "index": 1,
+      "pose": "lie",
+      "position": [
+        -20.01,
+        0,
+        20.155
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -19.2125,
+        0,
+        20.155
+      ]
+    },
+    {
+      "id": "SLOT_pool_lie_2",
+      "room": "pool",
+      "kind": "lie",
+      "index": 2,
+      "pose": "lie",
+      "position": [
+        -18.415,
+        0,
+        20.155
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -17.6175,
+        0,
+        20.155
+      ]
+    },
+    {
+      "id": "SLOT_pool_lie_3",
+      "room": "pool",
+      "kind": "lie",
+      "index": 3,
+      "pose": "lie",
+      "position": [
+        -13.63,
+        0,
+        20.155
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -12.8325,
+        0,
+        20.155
+      ]
+    },
+    {
+      "id": "SLOT_pool_lie_4",
+      "room": "pool",
+      "kind": "lie",
+      "index": 4,
+      "pose": "lie",
+      "position": [
+        -12.035,
+        0,
+        20.155
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -11.2375,
+        0,
+        20.155
+      ]
+    },
+    {
+      "id": "SLOT_pool_lounge_1",
+      "room": "pool",
+      "kind": "lounge",
+      "index": 1,
+      "pose": "lowsit",
+      "position": [
+        -8.99,
+        0,
+        21.46
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -8.99,
+        0,
+        22.475
+      ]
+    },
+    {
+      "id": "SLOT_pool_lounge_2",
+      "room": "pool",
+      "kind": "lounge",
+      "index": 2,
+      "pose": "lowsit",
+      "position": [
+        -8.12,
+        0,
+        21.46
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -8.12,
+        0,
+        22.475
+      ]
+    },
+    {
+      "id": "SLOT_pool_lounge_3",
+      "room": "pool",
+      "kind": "lounge",
+      "index": 3,
+      "pose": "lowsit",
+      "position": [
+        -7.25,
+        0,
+        21.46
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -7.25,
+        0,
+        22.475
+      ]
+    },
+    {
+      "id": "SLOT_pool_spa_1",
+      "room": "pool",
+      "kind": "spa",
+      "index": 1,
+      "pose": "spa",
+      "position": [
+        -7.25,
+        0,
+        14.7175
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -7.105,
+        0,
+        17.6175
+      ]
+    },
+    {
+      "id": "SLOT_pool_spa_2",
+      "room": "pool",
+      "kind": "spa",
+      "index": 2,
+      "pose": "spa",
+      "position": [
+        -6.09,
+        0,
+        14.7175
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0,
+      "approach": [
+        -6.235,
+        0,
+        17.6175
+      ]
+    },
+    {
+      "id": "SLOT_pool_swim_1",
+      "room": "pool",
+      "kind": "swim",
+      "index": 1,
+      "pose": "swim",
+      "position": [
+        -18.56,
+        0,
+        16.095
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        -18.56,
+        0,
+        13.05
+      ]
+    },
+    {
+      "id": "SLOT_pool_swim_2",
+      "room": "pool",
+      "kind": "swim",
+      "index": 2,
+      "pose": "swim",
+      "position": [
+        -16.82,
+        0,
+        15.515
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708,
+      "approach": [
+        -16.82,
+        0,
+        13.05
+      ]
+    },
+    {
+      "id": "SLOT_pool_swim_3",
+      "room": "pool",
+      "kind": "swim",
+      "index": 3,
+      "pose": "swim",
+      "position": [
+        -15.08,
+        0,
+        16.095
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        -15.08,
+        0,
+        13.05
+      ]
+    },
+    {
+      "id": "SLOT_pool_swim_4",
+      "room": "pool",
+      "kind": "swim",
+      "index": 4,
+      "pose": "swim",
+      "position": [
+        -12.47,
+        0,
+        15.37
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        -12.47,
+        0,
+        13.05
+      ]
+    },
+    {
+      "id": "SLOT_pool_view_1",
+      "room": "pool",
+      "kind": "view",
+      "index": 1,
+      "pose": "view",
+      "position": [
+        -22.475,
+        0,
+        12.615
+      ],
+      "facing": [
+        -1.3141,
+        0.6128
+      ],
+      "yaw": -1.1345
+    },
+    {
+      "id": "SLOT_pool_view_2",
+      "room": "pool",
+      "kind": "view",
+      "index": 2,
+      "pose": "view",
+      "position": [
+        -22.475,
+        0,
+        15.95
+      ],
+      "facing": [
+        -1.2557,
+        0.725
+      ],
+      "yaw": -1.0472
+    },
+    {
+      "id": "SLOT_pool_view_3",
+      "room": "pool",
+      "kind": "view",
+      "index": 3,
+      "pose": "view",
+      "position": [
+        -22.475,
+        0,
+        19.14
+      ],
+      "facing": [
+        -1.1108,
+        0.932
+      ],
+      "yaw": -0.8727
+    },
+    {
+      "id": "SLOT_pool_view_4",
+      "room": "pool",
+      "kind": "view",
+      "index": 4,
+      "pose": "view",
+      "position": [
+        -18.27,
+        0,
+        24.505
+      ],
+      "facing": [
+        -0.8317,
+        1.1878
+      ],
+      "yaw": -0.6109
+    },
+    {
+      "id": "SLOT_pool_view_5",
+      "room": "pool",
+      "kind": "view",
+      "index": 5,
+      "pose": "view",
+      "position": [
+        -20.59,
+        0,
+        24.505
+      ],
+      "facing": [
+        -0.9702,
+        1.0776
+      ],
+      "yaw": -0.733
+    },
+    {
+      "id": "SLOT_serverroom_check_1",
+      "room": "serverroom",
+      "kind": "check",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        34.8,
+        0,
+        4.2775
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "SLOT_serverroom_check_2",
+      "room": "serverroom",
+      "kind": "check",
+      "index": 2,
+      "pose": "idle",
+      "position": [
+        36.975,
+        0,
+        7.0325
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_serverroom_console_1",
+      "room": "serverroom",
+      "kind": "console",
+      "index": 1,
+      "pose": "typing",
+      "position": [
+        31.32,
+        0,
+        9.715
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416,
+      "approach": [
+        32.77,
+        0,
+        9.6425
+      ]
+    },
+    {
+      "id": "SLOT_studiofoto_pose_1",
+      "room": "studiofoto",
+      "kind": "pose",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        27.6225,
+        0,
+        5.075
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708
+    },
+    {
+      "id": "SLOT_studiofoto_shoot_1",
+      "room": "studiofoto",
+      "kind": "shoot",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        23.8525,
+        0,
+        5.075
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708
+    },
+    {
+      "id": "SLOT_studiopodcast_talk_1",
+      "room": "studiopodcast",
+      "kind": "talk",
+      "index": 1,
+      "pose": "sit_talk",
+      "position": [
+        25.5055,
+        0,
+        -9.28
+      ],
+      "facing": [
+        1.45,
+        0
+      ],
+      "yaw": 1.5708,
+      "approach": [
+        24.7225,
+        0,
+        -9.28
+      ]
+    },
+    {
+      "id": "SLOT_studiopodcast_talk_2",
+      "room": "studiopodcast",
+      "kind": "talk",
+      "index": 2,
+      "pose": "sit_talk",
+      "position": [
+        27.4195,
+        0,
+        -9.28
+      ],
+      "facing": [
+        -1.45,
+        0
+      ],
+      "yaw": -1.5708,
+      "approach": [
+        28.2025,
+        0,
+        -9.28
+      ]
+    },
+    {
+      "id": "SLOT_studiovideo_film_1",
+      "room": "studiovideo",
+      "kind": "film",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        19.9375,
+        0,
+        -8.3375
+      ],
+      "facing": [
+        0,
+        -1.45
+      ],
+      "yaw": -3.1416
+    },
+    {
+      "id": "SLOT_studiovideo_record_1",
+      "room": "studiovideo",
+      "kind": "record",
+      "index": 1,
+      "pose": "idle",
+      "position": [
+        19.9375,
+        0,
+        -12.47
+      ],
+      "facing": [
+        0,
+        1.45
+      ],
+      "yaw": 0
+    }
+  ],
+  "screens": [
+    "aiteam_desk_1",
+    "aiteam_desk_2",
+    "aiteam_desk_3",
+    "aiteam_desk_4",
+    "aiteam_desk_5",
+    "aiteam_desk_6",
+    "aiteam_desk_7",
+    "aiteam_desk_8",
+    "aiteam_wall",
+    "arcade_1",
+    "arcade_2",
+    "arcade_3",
+    "arcade_4",
+    "arcade_5",
+    "arcade_6",
+    "gameroom_tv",
+    "joyce_desk_1",
+    "joyce_desk_2",
+    "joyce_desk_3",
+    "joyce_desk_4",
+    "joyce_desk_5",
+    "joyce_desk_6",
+    "joyce_desk_7",
+    "joyce_desk_8",
+    "lounge_tv",
+    "luffy_desk_1",
+    "luffy_desk_10",
+    "luffy_desk_2",
+    "luffy_desk_3",
+    "luffy_desk_4",
+    "luffy_desk_5",
+    "luffy_desk_6",
+    "luffy_desk_7",
+    "luffy_desk_8",
+    "luffy_desk_9",
+    "meeting_tv",
+    "studiovideo_cart"
+  ],
+  "zones": [
+    {
+      "id": "pool_water",
+      "kind": "water",
+      "minX": -21.025,
+      "maxX": -10.875,
+      "minZ": 13.92,
+      "maxZ": 18.27
+    },
+    {
+      "id": "jacuzzi_water",
+      "kind": "water",
+      "minX": -7.83,
+      "maxX": -5.51,
+      "minZ": 14.21,
+      "maxZ": 16.53
+    }
+  ]
+}

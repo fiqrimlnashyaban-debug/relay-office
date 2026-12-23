@@ -1,0 +1,9 @@
+{
+  "id": "office-hq",
+  "name": "Relay Office",
+  "version": "0.1.0",
+  "license": "Original + CC0 (KayKit) + model Meshy milik pemilik (paket berbayar); lihat blender/ASSETS.md",
+  "office": "office.glb",
+  "layout": "office_layout.json",
+  "preview": "preview.png"
+}

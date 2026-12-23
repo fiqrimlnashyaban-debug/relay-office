@@ -1,0 +1,19 @@
+RELAY OFFICE — LISENSI PENGGUNAAN
+
+Hak cipta (c) 2026 YGHart. Semua hak dilindungi.
+
+1. Pembeli mendapat izin untuk memasang dan memakai paket ini (kode, model 3D, animasi, tekstur, dan tata letak
+   kantor) untuk keperluan pribadi maupun pekerjaan/bisnisnya sendiri, di komputer yang ia gunakan.
+2. Pembeli boleh mengubah paket ini untuk keperluannya sendiri (mis. mengganti nama agent, tugas, warna, atau tata letak).
+3. Pembeli TIDAK boleh menjual ulang, membagikan, mengunggah ke tempat umum, atau memberikan paket ini maupun
+   bagian-bagiannya (termasuk file model 3D, animasi, dan tekstur, baik asli maupun yang diubah) kepada pihak lain,
+   gratis maupun berbayar.
+4. Paket diberikan "sebagaimana adanya", tanpa jaminan apa pun. Penjual tidak bertanggung jawab atas kerugian
+   yang timbul dari pemakaian paket ini.
+
+Aset pihak ketiga di dalam paket:
+- KayKit Furniture Bits 1.0 dan KayKit Restaurant Bits 1.0 oleh Kay Lousberg (kaylousberg.com), lisensi CC0 1.0.
+  "Furniture & kitchen bits by Kay Lousberg (kaylousberg.com), CC0".
+- Decoder Draco (Google), lisensi Apache 2.0.
+- Pustaka JavaScript di app/ (React, three.js, react-three-fiber, dan lainnya) memakai lisensinya masing-masing
+  (MIT); lihat app/package.json.

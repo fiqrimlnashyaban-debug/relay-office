@@ -1,0 +1,797 @@
+{
+  "template": "templates/office-hq",
+  "anims": "models/anims_own.glb",
+  "characters": "models/characters",
+  "locomotion": {
+    "walk": "walk",
+    "idle": "idle",
+    "walkSpeed": 1.25,
+    "turnSpeed": 8,
+    "fade": 0.3
+  },
+  "agents": [],
+  "player": {
+    "character": "stock_programmer",
+    "walkSpeed": 1.6,
+    "runSpeed": 3.4
+  },
+  "poses": {
+    "eat": "sit",
+    "lie": "sit",
+    "spa": "sit",
+    "cook": "cook",
+    "beanbag": "gamepad",
+    "lowsit": "sit",
+    "view": "idle",
+    "arcade": "arcade",
+    "foosball": "arcade",
+    "airhockey": "arcade",
+    "pingpong": "arcade",
+    "billiard": "billiard"
+  },
+  "wind": {
+    "direction": [
+      1,
+      0.4
+    ],
+    "materials": {
+      "MAT_gen_tree": {
+        "amp": 0.09,
+        "height": 3,
+        "speed": 1.1,
+        "flutter": 0.012
+      },
+      "MAT_gen_palm": {
+        "amp": 0.16,
+        "height": 3.3,
+        "speed": 0.9,
+        "flutter": 0.02
+      }
+    }
+  },
+  "handTargets": {
+    "typing": {
+      "space": "root",
+      "left": [
+        0.14,
+        0.76,
+        0.4
+      ],
+      "right": [
+        -0.14,
+        0.76,
+        0.4
+      ],
+      "tap": 0.012
+    },
+    "sit": {
+      "space": "thigh",
+      "along": 0.55,
+      "lift": 0.035
+    },
+    "sit_talk": {
+      "space": "thigh",
+      "along": 0.6,
+      "lift": 0.035,
+      "tap": 0.04,
+      "speed": 2.5
+    },
+    "coffee": {
+      "space": "root",
+      "left": [
+        0.12,
+        1.1,
+        0.33
+      ],
+      "right": [
+        -0.13,
+        1.08,
+        0.31
+      ],
+      "tap": 0.03,
+      "speed": 3
+    }
+  },
+  "poseOffsetY": {
+    "swim": -0.68,
+    "spa": -0.25,
+    "lie": -0.2,
+    "beanbag": -0.22,
+    "lowsit": -0.1
+  },
+  "npcs": [
+    {
+      "id": "npc_satpam1",
+      "name": "Satpam",
+      "role": "Satpam",
+      "character": "npc_satpam1",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "room": "lobby",
+          "dwell": 12
+        },
+        {
+          "room": "corridor",
+          "dwell": 6
+        },
+        {
+          "room": "corridor",
+          "dwell": 6
+        },
+        {
+          "room": "aiteam",
+          "dwell": 6
+        },
+        {
+          "room": "serverroom",
+          "dwell": 8
+        },
+        {
+          "room": "corridor",
+          "dwell": 6
+        },
+        {
+          "room": "gameroom",
+          "dwell": 6
+        }
+      ]
+    },
+    {
+      "id": "npc_satpam2",
+      "name": "Satpam",
+      "role": "Satpam",
+      "character": "npc_satpam2",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "room": "pool",
+          "dwell": 9
+        },
+        {
+          "room": "corridor",
+          "dwell": 6
+        },
+        {
+          "room": "lounge",
+          "dwell": 6
+        },
+        {
+          "room": "kitchen",
+          "dwell": 4
+        },
+        {
+          "room": "pool",
+          "dwell": 9
+        },
+        {
+          "room": "studiofoto",
+          "dwell": 6
+        }
+      ]
+    },
+    {
+      "id": "npc_resepsionis",
+      "name": "Resepsionis",
+      "role": "Resepsionis",
+      "character": "npc_resepsionis",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "slot": "SLOT_lobby_reception_1",
+          "dwell": 60
+        },
+        {
+          "room": "lobby",
+          "dwell": 6,
+          "pose": "talk"
+        }
+      ]
+    },
+    {
+      "id": "npc_ob1",
+      "name": "OB",
+      "role": "OB",
+      "character": "npc_ob1",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "room": "kitchen",
+          "dwell": 6
+        },
+        {
+          "room": "joyce",
+          "dwell": 6
+        },
+        {
+          "room": "luffy",
+          "dwell": 6
+        },
+        {
+          "room": "meeting",
+          "dwell": 4
+        },
+        {
+          "room": "kitchen",
+          "dwell": 6
+        },
+        {
+          "room": "aiteam",
+          "dwell": 6
+        }
+      ]
+    },
+    {
+      "id": "npc_ob2",
+      "name": "OG",
+      "role": "OB",
+      "character": "npc_ob2",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "room": "kitchen",
+          "dwell": 6
+        },
+        {
+          "room": "studiovideo",
+          "dwell": 4
+        },
+        {
+          "room": "studiopodcast",
+          "dwell": 4
+        },
+        {
+          "room": "lounge",
+          "dwell": 6
+        },
+        {
+          "room": "lobby",
+          "dwell": 4
+        },
+        {
+          "room": "joyce",
+          "dwell": 6
+        }
+      ]
+    },
+    {
+      "id": "npc_cleaner",
+      "name": "Petugas Kebersihan",
+      "role": "Kebersihan",
+      "character": "npc_cleaner",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "room": "corridor",
+          "dwell": 9,
+          "pose": "sweep"
+        },
+        {
+          "room": "lobby",
+          "dwell": 9,
+          "pose": "sweep"
+        },
+        {
+          "room": "gameroom",
+          "dwell": 9,
+          "pose": "sweep"
+        },
+        {
+          "room": "lounge",
+          "dwell": 9,
+          "pose": "sweep"
+        },
+        {
+          "room": "luffy",
+          "dwell": 9,
+          "pose": "sweep"
+        },
+        {
+          "room": "studiofoto",
+          "dwell": 9,
+          "pose": "sweep"
+        },
+        {
+          "room": "pool",
+          "dwell": 9,
+          "pose": "sweep"
+        }
+      ]
+    },
+    {
+      "id": "npc_barista",
+      "name": "Barista",
+      "role": "Barista",
+      "character": "npc_barista",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "slot": "SLOT_kitchen_barista_1",
+          "dwell": 30
+        },
+        {
+          "room": "kitchen",
+          "dwell": 6
+        },
+        {
+          "room": "lounge",
+          "dwell": 4,
+          "pose": "talk"
+        }
+      ]
+    },
+    {
+      "id": "npc_koki",
+      "name": "Koki",
+      "role": "Koki",
+      "character": "npc_koki",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "slot": "SLOT_kitchen_cook_1",
+          "dwell": 38
+        },
+        {
+          "room": "kitchen",
+          "dwell": 8
+        }
+      ]
+    },
+    {
+      "id": "npc_it",
+      "name": "Teknisi IT",
+      "role": "Teknisi IT",
+      "character": "npc_it",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "slot": "SLOT_serverroom_console_1",
+          "dwell": 22
+        },
+        {
+          "slot": "SLOT_serverroom_check_2",
+          "dwell": 12
+        },
+        {
+          "slot": "SLOT_aiteam_robot_1",
+          "dwell": 12
+        },
+        {
+          "room": "joyce",
+          "dwell": 6
+        },
+        {
+          "room": "luffy",
+          "dwell": 6
+        }
+      ]
+    },
+    {
+      "id": "npc_lifeguard",
+      "name": "Penjaga Kolam",
+      "role": "Penjaga Kolam",
+      "character": "npc_lifeguard",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "room": "pool",
+          "dwell": 12
+        },
+        {
+          "slot": "SLOT_pool_lounge_3",
+          "dwell": 15
+        },
+        {
+          "room": "pool",
+          "dwell": 12
+        }
+      ]
+    },
+    {
+      "id": "npc_staff1",
+      "name": "Karyawan",
+      "role": "Karyawan",
+      "character": "npc_staff1",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "pool": "leisure",
+          "dwell": 15
+        },
+        {
+          "pool": "meeting",
+          "dwell": 18
+        },
+        {
+          "pool": "game",
+          "dwell": 15
+        },
+        {
+          "room": "corridor",
+          "dwell": 4
+        },
+        {
+          "pool": "leisure",
+          "dwell": 15
+        }
+      ]
+    },
+    {
+      "id": "npc_staff2",
+      "name": "Karyawan",
+      "role": "Karyawan",
+      "character": "npc_staff2",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "pool": "leisure",
+          "dwell": 15
+        },
+        {
+          "pool": "meeting",
+          "dwell": 18
+        },
+        {
+          "pool": "pemandangan",
+          "dwell": 15
+        },
+        {
+          "room": "corridor",
+          "dwell": 4
+        },
+        {
+          "pool": "leisure",
+          "dwell": 15
+        }
+      ]
+    },
+    {
+      "id": "npc_staff3",
+      "name": "Karyawan",
+      "role": "Karyawan",
+      "character": "npc_staff3",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "pool": "leisure",
+          "dwell": 15
+        },
+        {
+          "pool": "meeting",
+          "dwell": 18
+        },
+        {
+          "pool": "ngopi",
+          "dwell": 15
+        },
+        {
+          "room": "corridor",
+          "dwell": 4
+        },
+        {
+          "pool": "leisure",
+          "dwell": 15
+        }
+      ]
+    },
+    {
+      "id": "npc_staff4",
+      "name": "Karyawan",
+      "role": "Karyawan",
+      "character": "npc_staff4",
+      "spawn": "SLOT_lobby_spawn_1",
+      "routine": [
+        {
+          "pool": "leisure",
+          "dwell": 15
+        },
+        {
+          "pool": "meeting",
+          "dwell": 18
+        },
+        {
+          "pool": "santai",
+          "dwell": 15
+        },
+        {
+          "room": "corridor",
+          "dwell": 4
+        },
+        {
+          "pool": "leisure",
+          "dwell": 15
+        }
+      ]
+    }
+  ],
+  "pools": {
+    "makan": [
+      "SLOT_kitchen_eat_"
+    ],
+    "ngopi": [
+      "SLOT_kitchen_drink_",
+      "SLOT_pool_bar_"
+    ],
+    "santai": [
+      "SLOT_lounge_sit_",
+      "SLOT_gameroom_sit_",
+      "SLOT_pool_lounge_",
+      "SLOT_aiteam_sit_"
+    ],
+    "ngobrol": [
+      "SLOT_lounge_chat_"
+    ],
+    "game": [
+      "SLOT_gameroom_arcade_",
+      "SLOT_gameroom_billiard_",
+      "SLOT_gameroom_foos_",
+      "SLOT_gameroom_hockey_",
+      "SLOT_gameroom_pong_"
+    ],
+    "pemandangan": [
+      "SLOT_pool_view_"
+    ],
+    "kolam": [
+      "SLOT_pool_swim_",
+      "SLOT_pool_lie_",
+      "SLOT_pool_spa_"
+    ],
+    "meeting": [
+      "SLOT_meeting_talk_",
+      "SLOT_studiopodcast_talk_"
+    ],
+    "studio": [
+      "SLOT_studiovideo_",
+      "SLOT_studiofoto_"
+    ],
+    "leisure": [
+      "SLOT_aiteam_sit_",
+      "SLOT_gameroom_arcade_",
+      "SLOT_gameroom_billiard_",
+      "SLOT_gameroom_foos_",
+      "SLOT_gameroom_hockey_",
+      "SLOT_gameroom_pong_",
+      "SLOT_gameroom_sit_",
+      "SLOT_kitchen_drink_",
+      "SLOT_kitchen_eat_",
+      "SLOT_lounge_chat_",
+      "SLOT_lounge_sit_",
+      "SLOT_pool_bar_",
+      "SLOT_pool_lie_",
+      "SLOT_pool_lounge_",
+      "SLOT_pool_spa_",
+      "SLOT_pool_swim_",
+      "SLOT_pool_view_",
+      "SLOT_studiofoto_",
+      "SLOT_studiovideo_"
+    ]
+  },
+  "live": {
+    "panicAt": "major",
+    "panicPool": "santai"
+  },
+  "links": [],
+  "chat": {
+    "folders": [],
+    "teamFolder": {}
+  },
+  "teamRooms": {},
+  "title": "Relay Office",
+  "roomNames": {
+    "joyce": "Ruang Tim 1",
+    "luffy": "Ruang Tim 2",
+    "aiteam": "Ruang Tim 3"
+  },
+  "setup": {
+    "count": 0,
+    "spawn": "SLOT_lobby_spawn_1",
+    "characters": [
+      "joyce",
+      "aleecia",
+      "chopin",
+      "jane",
+      "lynelle",
+      "macallan",
+      "mozart",
+      "whisky",
+      "nova",
+      "kai",
+      "sora",
+      "rafi",
+      "stock_programmer",
+      "stock_designer",
+      "stock_marketing",
+      "stock_sales",
+      "stock_finance",
+      "stock_analyst",
+      "stock_data_specialist",
+      "stock_engineer",
+      "stock_hr_hijab",
+      "stock_intern",
+      "stock_senior_manager",
+      "stock_video_editor"
+    ],
+    "rooms": [
+      {
+        "id": "joyce",
+        "label": "Ruang Tim 1"
+      },
+      {
+        "id": "luffy",
+        "label": "Ruang Tim 2"
+      },
+      {
+        "id": "aiteam",
+        "label": "Ruang Tim 3",
+        "extra": [
+          "serverroom"
+        ]
+      }
+    ],
+    "routine": [
+      {
+        "slot": "$desk",
+        "dwell": 27
+      },
+      {
+        "pool": "$leisure",
+        "dwell": 15
+      },
+      {
+        "slot": "$desk",
+        "dwell": 27
+      },
+      {
+        "pool": "ngopi",
+        "dwell": 15
+      },
+      {
+        "pool": "meeting",
+        "dwell": 18
+      },
+      {
+        "slot": "$desk",
+        "dwell": 27
+      },
+      {
+        "pool": "$leisure",
+        "dwell": 15
+      },
+      {
+        "pool": "makan",
+        "dwell": 15
+      }
+    ],
+    "leisure": [
+      "santai",
+      "ngobrol",
+      "game",
+      "kolam",
+      "pemandangan",
+      "studio",
+      "leisure"
+    ],
+    "roles": [
+      {
+        "id": "project-manager",
+        "label": "Project Manager",
+        "brief": "Memecah tujuan jadi tugas, mengatur prioritas dan tenggat, memantau kemajuan, dan merangkum status untuk pemilik."
+      },
+      {
+        "id": "product-manager",
+        "label": "Product Manager",
+        "brief": "Menentukan apa yang dibangun dan kenapa: masalah pengguna, prioritas fitur, spesifikasi, dan ukuran keberhasilan."
+      },
+      {
+        "id": "programmer",
+        "label": "Programmer",
+        "brief": "Menulis, memperbaiki, dan merapikan kode; menjalankan tes; menjelaskan perubahan dengan singkat."
+      },
+      {
+        "id": "web-developer",
+        "label": "Web Developer",
+        "brief": "Membangun dan merawat website: halaman, tampilan, performa, SEO dasar, dan deploy."
+      },
+      {
+        "id": "devops",
+        "label": "DevOps",
+        "brief": "Mengurus server, deploy, otomasi, pemantauan, dan cadangan supaya aplikasi stabil dan aman."
+      },
+      {
+        "id": "qa",
+        "label": "QA / Tester",
+        "brief": "Menguji fitur, mencari bug, menulis langkah reproduksi, dan memastikan perbaikan benar-benar berhasil."
+      },
+      {
+        "id": "designer",
+        "label": "Desainer UI/UX",
+        "brief": "Merancang tampilan dan alur yang mudah dipakai, memberi masukan visual, dan menjaga konsistensi gaya."
+      },
+      {
+        "id": "graphic-designer",
+        "label": "Graphic Designer",
+        "brief": "Membuat desain visual untuk media sosial, iklan, presentasi, dan materi cetak sesuai identitas merek."
+      },
+      {
+        "id": "content-creator",
+        "label": "Content Creator",
+        "brief": "Membuat ide dan naskah konten (video, carousel, artikel), kalender konten, dan menyesuaikan gaya ke tiap platform."
+      },
+      {
+        "id": "scriptwriter",
+        "label": "Scriptwriter",
+        "brief": "Menulis naskah video pendek dan panjang: hook, alur cerita, dialog, dan ajakan, siap direkam atau diedit."
+      },
+      {
+        "id": "copywriter",
+        "label": "Copywriter",
+        "brief": "Menulis teks yang jelas dan menjual: judul, caption, halaman penjualan, email, dan iklan."
+      },
+      {
+        "id": "social-media",
+        "label": "Social Media Specialist",
+        "brief": "Mengatur jadwal posting, menulis caption, membalas komentar, dan membaca performa akun."
+      },
+      {
+        "id": "video-editor",
+        "label": "Video Editor",
+        "brief": "Menyusun naskah potong, struktur video, subtitle, dan daftar bahan untuk video pendek maupun panjang."
+      },
+      {
+        "id": "marketing",
+        "label": "Marketing",
+        "brief": "Menyusun strategi pemasaran, kampanye, riset pasar dan pesaing, serta mengukur hasilnya."
+      },
+      {
+        "id": "ads",
+        "label": "Ads Specialist",
+        "brief": "Merancang dan mengoptimalkan iklan berbayar (Meta, Google, TikTok): target, materi, anggaran, dan laporan."
+      },
+      {
+        "id": "seo",
+        "label": "SEO Specialist",
+        "brief": "Meningkatkan peringkat website di Google: riset kata kunci, optimasi halaman, konten, dan audit teknis."
+      },
+      {
+        "id": "sales",
+        "label": "Sales",
+        "brief": "Menyiapkan penawaran, skrip follow-up, daftar prospek, dan ringkasan kebutuhan klien."
+      },
+      {
+        "id": "admin-toko",
+        "label": "Admin Toko Online",
+        "brief": "Mengelola toko online: produk, stok, pesanan, pertanyaan pembeli, dan laporan penjualan."
+      },
+      {
+        "id": "support",
+        "label": "Customer Support",
+        "brief": "Menjawab pertanyaan pelanggan dengan ramah, membuat FAQ, dan meneruskan masalah yang perlu ditangani."
+      },
+      {
+        "id": "research",
+        "label": "Riset & Analis Data",
+        "brief": "Mencari dan memeriksa informasi, mengolah data, dan menyajikan temuan dengan sumber yang jelas."
+      },
+      {
+        "id": "finance",
+        "label": "Keuangan",
+        "brief": "Merapikan catatan keuangan, anggaran, invoice, dan laporan sederhana (bukan nasihat investasi)."
+      },
+      {
+        "id": "hr",
+        "label": "HR & Admin",
+        "brief": "Menyusun SOP, dokumen, jadwal, dan pengumuman internal; menjaga administrasi tetap rapi."
+      },
+      {
+        "id": "translator",
+        "label": "Penerjemah",
+        "brief": "Menerjemahkan dan melokalkan teks antarbahasa dengan makna, istilah, dan gaya yang tepat."
+      },
+      {
+        "id": "assistant",
+        "label": "Asisten Pribadi",
+        "brief": "Membantu tugas sehari-hari: merangkum, mengingatkan, menyusun email dan daftar kerja."
+      }
+    ]
+  }
+}
